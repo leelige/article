@@ -2,6 +2,17 @@
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-11-29 01:18:29**|**From Synthetic Databases to Relational Representations: The Role of Curricula, DFS, and Depth in Graph-Based Relational Foundation Models**|Mohammad Sadeq Abolhasani et.al.|[2611.39205v1](http://arxiv.org/abs/2611.39205v1)|null|
+|**2026-11-27 08:16:01**|**CLEAR: A Causal, Lightweight, and Explainable Artifact Removal Framework for Wearable ECG Monitoring**|Bowen Li et.al.|[2611.37055v1](http://arxiv.org/abs/2611.37055v1)|null|
+|**2026-11-26 05:55:33**|**ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees**|Neil Marchant et.al.|[2611.35595v1](http://arxiv.org/abs/2611.35595v1)|null|
+|**2026-11-25 18:38:09**|**Towards Closing the Performance Gap in Cross-Modal Place Recognition**|Ofer Idan et.al.|[2611.34877v1](http://arxiv.org/abs/2611.34877v1)|[link](https://github.com/oferidan1/CrossPlace)|
+|**2026-11-25 10:49:41**|**Foundation interatomic potentials capture structural disorder in metallic glasses**|Dario Massa et.al.|[2611.34156v1](http://arxiv.org/abs/2611.34156v1)|null|
+|**2026-11-24 21:48:47**|**Electron--phonon interactions in a pseudo--atomic orbital basis: superconductivity, transport, spectroscopy and thermal emission from one interpolated vertex**|Marco Buongiorno Nardelli et.al.|[2611.33473v1](http://arxiv.org/abs/2611.33473v1)|null|
+|**2026-11-24 14:47:52**|**Joint CTC/Attention Decoding and Repertoire Priors for Staff-Level Recognition of Medieval Plainchant**|Robert Klugseder et.al.|[2611.38029v1](http://arxiv.org/abs/2611.38029v1)|null|
+|**2026-11-24 03:07:21**|**No Fixed Configuration Is Best: Context- and Cost-Aware Tuning of LLM Pipelines, with an Application to Schema Matching and Mapping**|Gokhan Kirlik et.al.|[2611.31864v1](http://arxiv.org/abs/2611.31864v1)|null|
+|**2026-11-23 09:52:02**|**Trustworthy Speech-Based Autism Screening under Class Imbalance with Uncertainty-Aware HuBERT Ensembles**|Nihel Loubna Ghennani et.al.|[2611.30390v1](http://arxiv.org/abs/2611.30390v1)|null|
+|**2026-11-19 19:20:36**|**TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator**|Moritz Pötzsch et.al.|[2611.26722v1](http://arxiv.org/abs/2611.26722v1)|[link](https://github.com/tum-ai/toumaii-gen)|
+|**2026-11-18 12:26:30**|**RespCCT and FreqCCT: Compact, Explainable and Cost-Aware Convolutional Transformers for Multi-Class Respiratory Disease Classification**|Auntor Chakma et.al.|[2611.24323v1](http://arxiv.org/abs/2611.24323v1)|null|
 |**2026-11-09 17:18:21**|**NIFT-SQL: Customer-Supervised Table Scoring for Enterprise Text-to-SQL Retrieval**|Arjun Rao et.al.|[2611.12731v1](http://arxiv.org/abs/2611.12731v1)|null|
 |**2026-11-06 16:55:37**|**ICare-DT: a digital twin for continuous forecasting of intensive care patients**|Yanke Li et.al.|[2611.09712v1](http://arxiv.org/abs/2611.09712v1)|null|
 |**2026-11-05 07:30:55**|**Per-Query Recall Guarantees for Approximate Nearest Neighbor Search in Dynamic Vector Databases**|Woong-Kee Loh et.al.|[2611.07579v2](http://arxiv.org/abs/2611.07579v2)|null|
@@ -21,14 +32,3 @@
 |**2026-10-16 15:28:34**|**GEMS: Molecular Structure Elucidation as Learned Search over Isomer Graphs**|Utku Umur Acikalin et.al.|[2610.23617v1](http://arxiv.org/abs/2610.23617v1)|null|
 |**2026-10-16 07:43:20**|**Path to Prior-Data Fitted Relational Models via Learned Latent Multi-table Representations**|Mohammad Sadeq Abolhasani et.al.|[2610.23073v1](http://arxiv.org/abs/2610.23073v1)|null|
 |**2026-10-15 06:02:39**|**Money-Mule Detection as a Relational Learning Problem: A Study on the RBIH NFPC Dataset**|Owais Ahmad et.al.|[2610.21314v1](http://arxiv.org/abs/2610.21314v1)|null|
-|**2026-10-14 12:04:11**|**Sorption Molecular Dynamics of Point Defects in 2D Materials with a Machine Learning Potential**|Nils-Ruben Skogemyr et.al.|[2610.20063v1](http://arxiv.org/abs/2610.20063v1)|null|
-|**2026-10-14 06:10:29**|**Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction**|Irsyaad Rijwan et.al.|[2610.19640v1](http://arxiv.org/abs/2610.19640v1)|null|
-|**2026-10-13 07:27:44**|**RT-J: Large-Scale Pretraining of Relational Transformers for Context-Efficient Predictions**|Rishabh Ranjan et.al.|[2610.17867v3](http://arxiv.org/abs/2610.17867v3)|null|
-|**2026-10-12 19:22:19**|**GPU Goldmines: Tunable WebGPU Kernels for Edge LLM Inference**|Rithik Sharma et.al.|[2610.17321v1](http://arxiv.org/abs/2610.17321v1)|null|
-|**2026-10-12 16:41:59**|**Nearest Neighbor Functional Curve Completion for Intraday Probabilistic Revisions of Renewable Generation Forecasts**|Guillermo Terrén-Serrano et.al.|[2610.17075v1](http://arxiv.org/abs/2610.17075v1)|null|
-|**2026-10-12 14:56:21**|**Mining Cross-Modal Perception Gaps in Autonomous Driving: When Camera and LiDAR Disagree**|Hongsen Cao et.al.|[2610.16906v1](http://arxiv.org/abs/2610.16906v1)|null|
-|**2026-10-09 08:35:28**|**Complexity-Calibrated Reconstruction Discrepancy for No-Reference Point Cloud Quality Assessment**|Haocheng Wu et.al.|[2610.13219v1](http://arxiv.org/abs/2610.13219v1)|[link](https://github.com/HC-W-whc/CCRD-NR-PCQA.git)|
-|**2026-10-08 16:36:39**|**HarnessSQL: Harness-Native Training for SQL Agents in Realistic Database Environments**|Haolin Yang et.al.|[2610.12274v3](http://arxiv.org/abs/2610.12274v3)|null|
-|**2026-10-08 15:48:07**|**A Closer Look at Agentic BBO: Benchmarking LLM Agents for Black-Box Optimization**|Ming Chen et.al.|[2610.12183v1](http://arxiv.org/abs/2610.12183v1)|[link](https://github.com/lamda-bbo/agentic-bbo)|
-|**2026-10-08 04:30:54**|**SteerCast: Retrieval-Based Latent Steering for Decoder-Only Time Series Forecasting**|Van Dai Do et.al.|[2610.11229v1](http://arxiv.org/abs/2610.11229v1)|null|
-|**2026-10-06 10:19:43**|**When Plans Change Answers: Formalizing Cost-Accuracy Optimization for Semantic Queries**|Kyoungmin Kim et.al.|[2610.08089v2](http://arxiv.org/abs/2610.08089v2)|null|

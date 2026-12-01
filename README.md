@@ -1,11 +1,24 @@
 # arxiv-daily
- 自动更新 @ 2026-11-18 01:09:25 Asia/Shanghai
+ 自动更新 @ 2026-12-01 12:30:56 Asia/Shanghai
 
 ## Cost Model
 
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-11-28 13:52:26**|**Accelerated Discovery of Ultralow-Thermal-Conductivity Crystals via Structure-to-Property Prediction and Machine-Learning Interatomic Potentials**|Xiao-Qi Han et.al.|[2611.38832v1](http://arxiv.org/abs/2611.38832v1)|null|
+|**2026-11-27 21:32:44**|**Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL**|Sharath Chandra Kampili et.al.|[2611.38297v1](http://arxiv.org/abs/2611.38297v1)|null|
+|**2026-11-27 12:39:11**|**Value-grounded schema-graph reasoning for auditable Text-to-SQL in electronic medical records**|Weikuan Qiu et.al.|[2611.37363v1](http://arxiv.org/abs/2611.37363v1)|null|
+|**2026-11-26 05:55:33**|**ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees**|Neil Marchant et.al.|[2611.35595v1](http://arxiv.org/abs/2611.35595v1)|null|
+|**2026-11-25 15:35:33**|**Physics-Guided Generative Modelling of Oxy-Combustion Flame Images: From Conditional LSGANs to Denoising Diffusion Models**|Imane Er-rabhi et.al.|[2611.34568v1](http://arxiv.org/abs/2611.34568v1)|null|
+|**2026-11-25 08:39:42**|**Will national renewable costs continue declining?**|C. Lennart Baumgärtner et.al.|[2611.33978v1](http://arxiv.org/abs/2611.33978v1)|null|
+|**2026-11-23 23:14:41**|**LimoBench: How Street Smart Are Large Language Models?**|Gautam Choudhary et.al.|[2611.31682v1](http://arxiv.org/abs/2611.31682v1)|null|
+|**2026-11-23 11:40:54**|**Nonequilibrium Dynamics of R-loop Formation in the CRISPR-Cas9 System**|Yu Liu et.al.|[2611.30527v1](http://arxiv.org/abs/2611.30527v1)|null|
+|**2026-11-20 15:25:07**|**A Cognitive Agentic AI Framework for Interactive Process Analysis and Optimization**|Trung Ngoc Trinha et.al.|[2611.27725v1](http://arxiv.org/abs/2611.27725v1)|null|
+|**2026-11-19 02:13:01**|**Efficient Privacy-Preserving High-Dimensional Approximate Nearest Neighbor Search**|Lyu Xu et.al.|[2611.25374v1](http://arxiv.org/abs/2611.25374v1)|null|
+|**2026-11-18 12:26:30**|**RespCCT and FreqCCT: Compact, Explainable and Cost-Aware Convolutional Transformers for Multi-Class Respiratory Disease Classification**|Auntor Chakma et.al.|[2611.24323v1](http://arxiv.org/abs/2611.24323v1)|null|
+|**2026-11-17 07:15:00**|**ML-IAM v1.0: Emulating Integrated Assessment Models With Machine Learning**|Yen Shin et.al.|[2611.35003v1](http://arxiv.org/abs/2611.35003v1)|null|
+|**2026-11-17 06:10:32**|**OfficePrism: Benchmarking Agents on Single-Domain Operations Across Enterprise Business Functions**|Hanfeng Liu et.al.|[2611.22262v1](http://arxiv.org/abs/2611.22262v1)|null|
 |**2026-11-16 12:14:15**|**Adaptive-Elbow Graph Traversal for Schema Retrieval in Text-to-SQL**|Fabio Picariello et.al.|[2611.20979v1](http://arxiv.org/abs/2611.20979v1)|null|
 |**2026-11-16 09:51:56**|**QuarkDB: A Hybrid Database System for Quantum Data Management**|Wenrui Zhang et.al.|[2611.20807v1](http://arxiv.org/abs/2611.20807v1)|null|
 |**2026-11-16 04:36:07**|**Optimizing Query Decomposition for Reliable Validation**|Shuo Zhang et.al.|[2611.20511v1](http://arxiv.org/abs/2611.20511v1)|null|
@@ -18,31 +31,20 @@
 |**2026-11-09 13:59:54**|**KPG193-ext: A Synthetic Korean Power Grid Test System for Stability Analysis**|Sungyoon Song et.al.|[2611.12439v1](http://arxiv.org/abs/2611.12439v1)|null|
 |**2026-11-09 11:30:44**|**SNAPRAG: Cost-Efficient Knowledge Extraction Attack on RAG Systems via Adversarial Perturbations**|Melih Coşğun et.al.|[2611.12241v1](http://arxiv.org/abs/2611.12241v1)|null|
 |**2026-11-08 01:59:34**|**Learning Electronic Band Structures Across the s, p, d Blocks with an Empirical Pseudopotential Network**|Qiang Zhu et.al.|[2611.11070v1](http://arxiv.org/abs/2611.11070v1)|null|
-|**2026-11-07 23:15:23**|**Lightfoot: Graph Retrieval-Augmented Generation with Exact, Model-Free Document Deletion**|Uday Allu et.al.|[2611.11010v1](http://arxiv.org/abs/2611.11010v1)|[link](https://github.com/udayallu-ml/Lightfoot-GraphRAG)|
+|**2026-11-07 23:15:23**|**Lightfoot: Graph Retrieval-Augmented Generation with Exact, Model-Free Document Deletion**|Uday Allu et.al.|[2611.11010v2](http://arxiv.org/abs/2611.11010v2)|null|
 |**2026-11-06 12:11:34**|**Enabling Privacy-Preserving Natural Language Access to Industrial Smart Meter Data**|Carlos Martín-Abellán et.al.|[2611.09372v1](http://arxiv.org/abs/2611.09372v1)|null|
 |**2026-11-05 13:04:20**|**ArcadeDB in Python: An In-Process Multi-Model Database**|Taewoon Kim et.al.|[2611.07971v1](http://arxiv.org/abs/2611.07971v1)|null|
 |**2026-11-05 11:42:06**|**State and spatial completion of 1D premixed flames for hydrogen and methane combustion**|Federico Rios Tascon et.al.|[2611.10029v1](http://arxiv.org/abs/2611.10029v1)|null|
 |**2026-11-04 23:35:57**|**Efficient Projection-Based Reduced-Order Modeling for Computational Fluid Dynamics via Multifidelity Basis Construction**|Ashok Viswanathan et.al.|[2611.07231v1](http://arxiv.org/abs/2611.07231v1)|null|
-|**2026-11-04 05:33:09**|**A Comparative Study of Importance Attribution to Columns in Deep Learning over Relational Databases**|Hila Levi-Yosefi et.al.|[2611.05986v1](http://arxiv.org/abs/2611.05986v1)|null|
-|**2026-11-04 03:30:47**|**When Is One Query per Template Enough? Adapting Learned Cost Models to New Hardware**|Krish Patel et.al.|[2611.05892v1](http://arxiv.org/abs/2611.05892v1)|null|
-|**2026-11-04 03:18:21**|**Optimizing Geo-replicated Deterministic Databases**|Yunhao Mao et.al.|[2611.05882v1](http://arxiv.org/abs/2611.05882v1)|null|
-|**2026-11-03 06:34:45**|**Silent Instrument Errors Reorder Agent Leaderboards**|Yangze Liu et.al.|[2611.04399v1](http://arxiv.org/abs/2611.04399v1)|null|
-|**2026-11-02 16:35:19**|**On inverse aggregate network assignment games**|Joseph Y. J. Chow et.al.|[2611.03409v1](http://arxiv.org/abs/2611.03409v1)|null|
-|**2026-11-02 15:33:40**|**SQLoom: Set-Contrastive Learning of Syntactic, Semantic, and Logical Dependencies for Text-to-SQL**|Hao Fu et.al.|[2611.03298v1](http://arxiv.org/abs/2611.03298v1)|null|
-|**2026-11-02 05:56:19**|**Organizational Learning in Materials Discovery Campaigns: Which Databases, Calculations, and Agent Teams Pay Off**|Kinston Ackölf et.al.|[2611.02571v1](http://arxiv.org/abs/2611.02571v1)|null|
-|**2026-11-01 23:29:55**|**Toward Agentic AI-Ready Workflows in Built Environment Organizations: Knowledge Structures and Interoperability Challenges**|Ahmet Bahaddin Ersoz et.al.|[2611.02286v1](http://arxiv.org/abs/2611.02286v1)|null|
-|**2026-11-01 03:47:55**|**Federated Vector Retrieval across Heterogeneous VectorDBs**|Mintaek Lim et.al.|[2611.01514v2](http://arxiv.org/abs/2611.01514v2)|null|
-|**2026-10-31 17:00:57**|**CompSkill: Compiling Execution Experience for Skill Retrieval**|Qi Shen et.al.|[2611.01115v1](http://arxiv.org/abs/2611.01115v1)|[link](https://github.com/satoshinji2992/CompSkill)|
-|**2026-10-30 13:58:55**|**Machine learning surrogates for multi-geometry EDGE2D-EIRENE studies of MAST Upgrade**|George K. Holt et.al.|[2610.41756v1](http://arxiv.org/abs/2610.41756v1)|null|
-|**2026-10-30 08:19:23**|**Fidelity Synopses: Pre-Execution Plan Selection for Approximate Vector Search**|Adithya Ramanatha et.al.|[2610.41407v1](http://arxiv.org/abs/2610.41407v1)|null|
-|**2026-10-30 02:48:37**|**Context as Infrastructure: Knowledge Compilation for Retrieval in Agentic Systems with Harnesses**|Zhichang Yu et.al.|[2610.41172v1](http://arxiv.org/abs/2610.41172v1)|[link](https://github.com/infiniflow/ragflow)|
 
 ## Knob Tuning
 
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
-|**2026-11-15 06:42:48**|**Grounding Language Models in Speech Does Not Fix "AI Flavor": Calibrated LLM Judges, Goodhart Traps, and a Preference-Tuning Fix**|Dongwu Qian et.al.|[2611.19840v1](http://arxiv.org/abs/2611.19840v1)|null|
+|**2026-11-27 20:49:18**|**Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting**|Jiajun Fan et.al.|[2611.38273v1](http://arxiv.org/abs/2611.38273v1)|null|
+|**2026-11-23 12:27:10**|**Timestep Selection in Diffusion-Based OTFS Channel Estimation**|Yi Luo et.al.|[2611.30586v1](http://arxiv.org/abs/2611.30586v1)|null|
+|**2026-11-15 06:42:48**|**Grounding Language Models in Speech Does Not Fix "AI Flavor": Calibrated LLM Judges, Goodhart Traps, and a Preference-Tuning Fix**|Dongwu Qian et.al.|[2611.19840v2](http://arxiv.org/abs/2611.19840v2)|null|
 |**2026-11-08 09:19:09**|**Engineering ferroelectric nanocapacitors through interfacial phonon bias**|Iñigo Robredo-Magro et.al.|[2611.11256v1](http://arxiv.org/abs/2611.11256v1)|null|
 |**2026-11-04 05:48:15**|**How Far Can You Steer? Behavior-Capability Frontiers in Contrastive Activation Addition**|Deepanshu Raj et.al.|[2611.06001v1](http://arxiv.org/abs/2611.06001v1)|null|
 |**2026-11-02 15:25:17**|**Magnetic field as a tuning knob for edge mode interaction in integer quantum Hall interferometers**|Ning Ma et.al.|[2611.03284v1](http://arxiv.org/abs/2611.03284v1)|null|
@@ -70,14 +72,23 @@
 |**2026-09-02 08:03:08**|**Linker Functionalization and pH Tuning Enhance Solar-Driven Catalytic CO$_2$ Reduction in MOF-5**|Julia Santana-Andreo et.al.|[2609.02256v2](http://arxiv.org/abs/2609.02256v2)|null|
 |**2026-08-31 19:23:24**|**Engineering tunable $p$-wave magnetism in antiferromagnetic bilayers**|Yu-Han Lin et.al.|[2609.00277v2](http://arxiv.org/abs/2609.00277v2)|null|
 |**2026-08-28 17:56:52**|**Layer-Controlled Intermolecular Coupling and Many-Body Effects in C$_{60}$ Films**|Hai-Lan Luo et.al.|[2608.28583v1](http://arxiv.org/abs/2608.28583v1)|null|
-|**2026-08-28 16:57:09**|**Modifying van der Waals Materials via Cavity Vacuum Fluctuations**|Mohammad Hassan et.al.|[2608.28521v2](http://arxiv.org/abs/2608.28521v2)|null|
-|**2026-08-25 07:11:12**|**Phase-controlled perfect nonlocal spin and charge diode effects in a four-terminal Josephson junction with $p$-wave magnets**|Lovy Sharma et.al.|[2608.24147v1](http://arxiv.org/abs/2608.24147v1)|null|
 
 ## Database Tuning
 
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-11-29 01:18:29**|**From Synthetic Databases to Relational Representations: The Role of Curricula, DFS, and Depth in Graph-Based Relational Foundation Models**|Mohammad Sadeq Abolhasani et.al.|[2611.39205v1](http://arxiv.org/abs/2611.39205v1)|null|
+|**2026-11-27 08:16:01**|**CLEAR: A Causal, Lightweight, and Explainable Artifact Removal Framework for Wearable ECG Monitoring**|Bowen Li et.al.|[2611.37055v1](http://arxiv.org/abs/2611.37055v1)|null|
+|**2026-11-26 05:55:33**|**ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees**|Neil Marchant et.al.|[2611.35595v1](http://arxiv.org/abs/2611.35595v1)|null|
+|**2026-11-25 18:38:09**|**Towards Closing the Performance Gap in Cross-Modal Place Recognition**|Ofer Idan et.al.|[2611.34877v1](http://arxiv.org/abs/2611.34877v1)|[link](https://github.com/oferidan1/CrossPlace)|
+|**2026-11-25 10:49:41**|**Foundation interatomic potentials capture structural disorder in metallic glasses**|Dario Massa et.al.|[2611.34156v1](http://arxiv.org/abs/2611.34156v1)|null|
+|**2026-11-24 21:48:47**|**Electron--phonon interactions in a pseudo--atomic orbital basis: superconductivity, transport, spectroscopy and thermal emission from one interpolated vertex**|Marco Buongiorno Nardelli et.al.|[2611.33473v1](http://arxiv.org/abs/2611.33473v1)|null|
+|**2026-11-24 14:47:52**|**Joint CTC/Attention Decoding and Repertoire Priors for Staff-Level Recognition of Medieval Plainchant**|Robert Klugseder et.al.|[2611.38029v1](http://arxiv.org/abs/2611.38029v1)|null|
+|**2026-11-24 03:07:21**|**No Fixed Configuration Is Best: Context- and Cost-Aware Tuning of LLM Pipelines, with an Application to Schema Matching and Mapping**|Gokhan Kirlik et.al.|[2611.31864v1](http://arxiv.org/abs/2611.31864v1)|null|
+|**2026-11-23 09:52:02**|**Trustworthy Speech-Based Autism Screening under Class Imbalance with Uncertainty-Aware HuBERT Ensembles**|Nihel Loubna Ghennani et.al.|[2611.30390v1](http://arxiv.org/abs/2611.30390v1)|null|
+|**2026-11-19 19:20:36**|**TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator**|Moritz Pötzsch et.al.|[2611.26722v1](http://arxiv.org/abs/2611.26722v1)|[link](https://github.com/tum-ai/toumaii-gen)|
+|**2026-11-18 12:26:30**|**RespCCT and FreqCCT: Compact, Explainable and Cost-Aware Convolutional Transformers for Multi-Class Respiratory Disease Classification**|Auntor Chakma et.al.|[2611.24323v1](http://arxiv.org/abs/2611.24323v1)|null|
 |**2026-11-09 17:18:21**|**NIFT-SQL: Customer-Supervised Table Scoring for Enterprise Text-to-SQL Retrieval**|Arjun Rao et.al.|[2611.12731v1](http://arxiv.org/abs/2611.12731v1)|null|
 |**2026-11-06 16:55:37**|**ICare-DT: a digital twin for continuous forecasting of intensive care patients**|Yanke Li et.al.|[2611.09712v1](http://arxiv.org/abs/2611.09712v1)|null|
 |**2026-11-05 07:30:55**|**Per-Query Recall Guarantees for Approximate Nearest Neighbor Search in Dynamic Vector Databases**|Woong-Kee Loh et.al.|[2611.07579v2](http://arxiv.org/abs/2611.07579v2)|null|
@@ -97,14 +108,3 @@
 |**2026-10-16 15:28:34**|**GEMS: Molecular Structure Elucidation as Learned Search over Isomer Graphs**|Utku Umur Acikalin et.al.|[2610.23617v1](http://arxiv.org/abs/2610.23617v1)|null|
 |**2026-10-16 07:43:20**|**Path to Prior-Data Fitted Relational Models via Learned Latent Multi-table Representations**|Mohammad Sadeq Abolhasani et.al.|[2610.23073v1](http://arxiv.org/abs/2610.23073v1)|null|
 |**2026-10-15 06:02:39**|**Money-Mule Detection as a Relational Learning Problem: A Study on the RBIH NFPC Dataset**|Owais Ahmad et.al.|[2610.21314v1](http://arxiv.org/abs/2610.21314v1)|null|
-|**2026-10-14 12:04:11**|**Sorption Molecular Dynamics of Point Defects in 2D Materials with a Machine Learning Potential**|Nils-Ruben Skogemyr et.al.|[2610.20063v1](http://arxiv.org/abs/2610.20063v1)|null|
-|**2026-10-14 06:10:29**|**Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction**|Irsyaad Rijwan et.al.|[2610.19640v1](http://arxiv.org/abs/2610.19640v1)|null|
-|**2026-10-13 07:27:44**|**RT-J: Large-Scale Pretraining of Relational Transformers for Context-Efficient Predictions**|Rishabh Ranjan et.al.|[2610.17867v3](http://arxiv.org/abs/2610.17867v3)|null|
-|**2026-10-12 19:22:19**|**GPU Goldmines: Tunable WebGPU Kernels for Edge LLM Inference**|Rithik Sharma et.al.|[2610.17321v1](http://arxiv.org/abs/2610.17321v1)|null|
-|**2026-10-12 16:41:59**|**Nearest Neighbor Functional Curve Completion for Intraday Probabilistic Revisions of Renewable Generation Forecasts**|Guillermo Terrén-Serrano et.al.|[2610.17075v1](http://arxiv.org/abs/2610.17075v1)|null|
-|**2026-10-12 14:56:21**|**Mining Cross-Modal Perception Gaps in Autonomous Driving: When Camera and LiDAR Disagree**|Hongsen Cao et.al.|[2610.16906v1](http://arxiv.org/abs/2610.16906v1)|null|
-|**2026-10-09 08:35:28**|**Complexity-Calibrated Reconstruction Discrepancy for No-Reference Point Cloud Quality Assessment**|Haocheng Wu et.al.|[2610.13219v1](http://arxiv.org/abs/2610.13219v1)|[link](https://github.com/HC-W-whc/CCRD-NR-PCQA.git)|
-|**2026-10-08 16:36:39**|**HarnessSQL: Harness-Native Training for SQL Agents in Realistic Database Environments**|Haolin Yang et.al.|[2610.12274v3](http://arxiv.org/abs/2610.12274v3)|null|
-|**2026-10-08 15:48:07**|**A Closer Look at Agentic BBO: Benchmarking LLM Agents for Black-Box Optimization**|Ming Chen et.al.|[2610.12183v1](http://arxiv.org/abs/2610.12183v1)|[link](https://github.com/lamda-bbo/agentic-bbo)|
-|**2026-10-08 04:30:54**|**SteerCast: Retrieval-Based Latent Steering for Decoder-Only Time Series Forecasting**|Van Dai Do et.al.|[2610.11229v1](http://arxiv.org/abs/2610.11229v1)|null|
-|**2026-10-06 10:19:43**|**When Plans Change Answers: Formalizing Cost-Accuracy Optimization for Semantic Queries**|Kyoungmin Kim et.al.|[2610.08089v2](http://arxiv.org/abs/2610.08089v2)|null|
