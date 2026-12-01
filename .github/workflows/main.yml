@@ -21,12 +21,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       # ============================================
-      # TODO [√] 创建 Python3.8+ 编译环境
+      # TODO [√] 创建 Python 编译环境
       # ============================================
-      - name: Set up Python 3.8
+      - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
-          python-version: 3.8
+          python-version: '3.12'
       # ============================================
       # TODO [√] 安装 Project 第三方依赖
       # ============================================
