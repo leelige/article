@@ -1,5 +1,5 @@
 # arxiv-daily
- 自动更新 @ 2026-12-05 00:29:37 Asia/Shanghai
+ 自动更新 @ 2026-12-06 00:38:59 Asia/Shanghai
 
 ## Cost Model
 
