@@ -2,6 +2,9 @@
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-04 15:40:01**|**Towards an atomistic foundation model for atmospheric aerosol nucleation**|Yongjian Lian et.al.|[2612.07673v1](http://arxiv.org/abs/2612.07673v1)|null|
+|**2026-12-04 11:53:01**|**Embedding Metagenomes via Parameter-Efficient Fine-Tuning**|Theo Karaboghossian et.al.|[2612.07352v1](http://arxiv.org/abs/2612.07352v1)|null|
+|**2026-12-04 04:46:32**|**Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL**|Qin Wang et.al.|[2612.06867v1](http://arxiv.org/abs/2612.06867v1)|null|
 |**2026-12-02 04:36:44**|**Lightweight No-Reference Video Quality Assessment for Consumer Devices With Dual Heterogeneously Pre-Trained CNNs and Trainable-Range Control**|Sungman Hong et.al.|[2612.03138v1](http://arxiv.org/abs/2612.03138v1)|null|
 |**2026-12-01 23:18:49**|**Leveraging a fine-tuned time-series foundation model for respiratory signal prediction with a limited number of patients: a feasibility study**|Changhwan Kim et.al.|[2612.02886v1](http://arxiv.org/abs/2612.02886v1)|null|
 |**2026-12-01 09:02:38**|**Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning**|Xinyue Yang et.al.|[2612.01313v2](http://arxiv.org/abs/2612.01313v2)|null|
@@ -29,6 +32,3 @@
 |**2026-10-30 13:58:22**|**CypherGuard: Database-Grounded Correction for Reliable Text-to-Cypher**|Zebin Chen et.al.|[2610.41755v1](http://arxiv.org/abs/2610.41755v1)|null|
 |**2026-10-30 13:45:49**|**Reimagining Text-to-SQL: A Survey of Large Language Model Architectures and Strategies**|Shikhar Dave et.al.|[2611.00171v1](http://arxiv.org/abs/2611.00171v1)|null|
 |**2026-10-30 08:19:23**|**Pre-Execution Plan Selection for Approximate Vector Search**|Adithya Ramanatha et.al.|[2610.41407v2](http://arxiv.org/abs/2610.41407v2)|null|
-|**2026-10-25 07:44:21**|**Enhancing Type 2 Diabetes Diagnosis with Evolutionary Algorithms and Machine Learning**|Parisa Rezaei et.al.|[2610.34123v1](http://arxiv.org/abs/2610.34123v1)|null|
-|**2026-10-24 17:29:24**|**EnvLunch: The Environment as a Free Lunch for Learning to Interact**|Wei Liu et.al.|[2610.33817v1](http://arxiv.org/abs/2610.33817v1)|null|
-|**2026-10-24 05:02:28**|**Secure and Functional Code Generation with Self-Evaluation**|Md Afif Al Mamun et.al.|[2610.33450v1](http://arxiv.org/abs/2610.33450v1)|null|

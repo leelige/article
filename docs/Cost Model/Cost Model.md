@@ -2,6 +2,8 @@
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-04 08:23:56**|**Cost-Gated Semantic Query Plan Arbitration and Calibrated Dynamic Decision Models for Property-Graph Databases**|Madhulatha Mandarapu et.al.|[2612.07061v1](http://arxiv.org/abs/2612.07061v1)|null|
+|**2026-12-04 04:46:32**|**Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL**|Qin Wang et.al.|[2612.06867v1](http://arxiv.org/abs/2612.06867v1)|null|
 |**2026-12-03 17:56:48**|**From Qubit Readout to DRBG Seed: A Per-Backend, Held-Out Entropy Account of a Cloud Quantum Randomness Service on Superconducting Hardware**|Hussain Billah et.al.|[2612.06168v1](http://arxiv.org/abs/2612.06168v1)|null|
 |**2026-12-03 08:46:19**|**SemMV: Materialized Views for Semantic Query Processing over Evolving Data**|Wanting Li et.al.|[2612.05260v1](http://arxiv.org/abs/2612.05260v1)|null|
 |**2026-12-02 21:33:20**|**Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization**|Sharath Chandra Kampili et.al.|[2612.04651v1](http://arxiv.org/abs/2612.04651v1)|null|
@@ -30,5 +32,3 @@
 |**2026-11-13 15:49:41**|**MEM-SQL: Memory-Empowered Text-to-SQL**|Xiaoqi Wang et.al.|[2611.18338v1](http://arxiv.org/abs/2611.18338v1)|null|
 |**2026-11-13 05:44:08**|**LuthorSQL: A One-Pass Text-to-SQL Model as System 1 for a Slower LLM Agent**|Ibrahim Memon et.al.|[2611.17780v1](http://arxiv.org/abs/2611.17780v1)|[link](https://github.com/IAMIbrahimmemon/luthorsql)|
 |**2026-11-12 18:56:22**|**Where LLM Agents Get Stuck Debugging Databases: Access More Than Reasoning**|Gustavo Pinto et.al.|[2611.17304v1](http://arxiv.org/abs/2611.17304v1)|null|
-|**2026-11-12 16:42:35**|**Evaluation of Music Version Retrieval Methods for Setlist Identification in Live Concerts**|Andres Ferraro et.al.|[2611.17070v1](http://arxiv.org/abs/2611.17070v1)|null|
-|**2026-11-12 07:09:05**|**Loss of the quadratic speedup in Grover search under local and coherent noise**|Imama Tul Birrah Khan et.al.|[2611.16398v1](http://arxiv.org/abs/2611.16398v1)|null|

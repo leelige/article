@@ -2,6 +2,7 @@
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-04 13:20:19**|**All-electrical quantum control of a silicon MOS qubit array via intrinsic spin-orbit coupling**|Noah D. Johnson et.al.|[2612.07449v1](http://arxiv.org/abs/2612.07449v1)|null|
 |**2026-12-01 19:12:52**|**fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding**|Daniel Gilo et.al.|[2612.02632v1](http://arxiv.org/abs/2612.02632v1)|null|
 |**2026-12-01 09:02:38**|**Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning**|Xinyue Yang et.al.|[2612.01313v2](http://arxiv.org/abs/2612.01313v2)|null|
 |**2026-11-27 20:49:18**|**Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting**|Jiajun Fan et.al.|[2611.38273v1](http://arxiv.org/abs/2611.38273v1)|null|
@@ -31,4 +32,3 @@
 |**2026-09-08 01:27:19**|**Tunable topological narrow bands in twisted bilayer-trilayer graphene**|Dong Wang et.al.|[2609.08104v1](http://arxiv.org/abs/2609.08104v1)|null|
 |**2026-09-04 17:51:48**|**Diffusion TV: Experiencing Diffusion Models through Tangible, Embodied Interaction**|Sihwa Park et.al.|[2609.05404v1](http://arxiv.org/abs/2609.05404v1)|null|
 |**2026-09-02 18:00:12**|**Tuning Andreev reflection and conductance in proximitized nanowires through the spin-orbit field direction**|Leonardo Musca et.al.|[2609.03020v1](http://arxiv.org/abs/2609.03020v1)|null|
-|**2026-09-02 08:03:08**|**Linker Functionalization and pH Tuning Enhance Solar-Driven Catalytic CO$_2$ Reduction in MOF-5**|Julia Santana-Andreo et.al.|[2609.02256v2](http://arxiv.org/abs/2609.02256v2)|null|
