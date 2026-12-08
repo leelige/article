@@ -9,6 +9,7 @@
 |**2026-12-01 23:18:49**|**Leveraging a fine-tuned time-series foundation model for respiratory signal prediction with a limited number of patients: a feasibility study**|Changhwan Kim et.al.|[2612.02886v1](http://arxiv.org/abs/2612.02886v1)|null|
 |**2026-12-01 09:02:38**|**Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning**|Xinyue Yang et.al.|[2612.01313v2](http://arxiv.org/abs/2612.01313v2)|null|
 |**2026-11-30 19:27:49**|**Beyond Standalone Indexes: A Pairing Paradigm for Approximate Nearest Neighbor Search**|Ahmed Samin Yeaser Kabir et.al.|[2612.00247v1](http://arxiv.org/abs/2612.00247v1)|null|
+|**2026-11-30 14:39:18**|**Universal Interatomic Potentials Already Know Electron Density**|Xin Chen et.al.|[2611.41300v3](http://arxiv.org/abs/2611.41300v3)|null|
 |**2026-11-30 06:46:25**|**Accelerated Discovery of Semiconductors with Ultralow Lattice Thermal Conductivity Using Domain Knowledge and uMLP**|Yateng Wang et.al.|[2611.40564v1](http://arxiv.org/abs/2611.40564v1)|null|
 |**2026-11-29 01:18:29**|**From Synthetic Databases to Relational Representations: The Role of Curricula, DFS, and Depth in Graph-Based Relational Foundation Models**|Mohammad Sadeq Abolhasani et.al.|[2611.39205v1](http://arxiv.org/abs/2611.39205v1)|null|
 |**2026-11-27 08:16:01**|**CLEAR: A Causal, Lightweight, and Explainable Artifact Removal Framework for Wearable ECG Monitoring**|Bowen Li et.al.|[2611.37055v2](http://arxiv.org/abs/2611.37055v2)|null|
@@ -31,4 +32,3 @@
 |**2026-10-30 15:56:54**|**Generative Design and Graph Neural Network Screening of Novel Bimetallic Alloy Catalysts for the Hydrogen Evolution Reaction**|Vipin Kurian Elavunkel et.al.|[2610.41932v1](http://arxiv.org/abs/2610.41932v1)|null|
 |**2026-10-30 13:58:22**|**CypherGuard: Database-Grounded Correction for Reliable Text-to-Cypher**|Zebin Chen et.al.|[2610.41755v1](http://arxiv.org/abs/2610.41755v1)|null|
 |**2026-10-30 13:45:49**|**Reimagining Text-to-SQL: A Survey of Large Language Model Architectures and Strategies**|Shikhar Dave et.al.|[2611.00171v1](http://arxiv.org/abs/2611.00171v1)|null|
-|**2026-10-30 08:19:23**|**Pre-Execution Plan Selection for Approximate Vector Search**|Adithya Ramanatha et.al.|[2610.41407v2](http://arxiv.org/abs/2610.41407v2)|null|

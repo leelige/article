@@ -2,6 +2,10 @@
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-07 18:54:03**|**Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL**|Arjun Rao et.al.|[2612.11688v1](http://arxiv.org/abs/2612.11688v1)|null|
+|**2026-12-07 10:01:10**|**Inferring person-specific physiological controllers from gait and using them to predict changes with a body-aware CVAE**|Giacomo Severini et.al.|[2612.10739v1](http://arxiv.org/abs/2612.10739v1)|null|
+|**2026-12-06 23:08:09**|**Learning from Failed Branches for Conflict-Driven Test-Time Reasoning**|Xin Zhang et.al.|[2612.10089v1](http://arxiv.org/abs/2612.10089v1)|null|
+|**2026-12-05 07:22:30**|**Optimizing Quantum Measurement Shots**|Tong Li et.al.|[2612.08644v1](http://arxiv.org/abs/2612.08644v1)|null|
 |**2026-12-04 08:23:56**|**Cost-Gated Semantic Query Plan Arbitration and Calibrated Dynamic Decision Models for Property-Graph Databases**|Madhulatha Mandarapu et.al.|[2612.07061v1](http://arxiv.org/abs/2612.07061v1)|null|
 |**2026-12-04 04:46:32**|**Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL**|Qin Wang et.al.|[2612.06867v1](http://arxiv.org/abs/2612.06867v1)|null|
 |**2026-12-03 17:56:48**|**From Qubit Readout to DRBG Seed: A Per-Backend, Held-Out Entropy Account of a Cloud Quantum Randomness Service on Superconducting Hardware**|Hussain Billah et.al.|[2612.06168v1](http://arxiv.org/abs/2612.06168v1)|null|
@@ -28,7 +32,3 @@
 |**2026-11-17 06:10:32**|**OfficePrism: Benchmarking Agents on Single-Domain Operations Across Enterprise Business Functions**|Hanfeng Liu et.al.|[2611.22262v1](http://arxiv.org/abs/2611.22262v1)|null|
 |**2026-11-16 12:14:15**|**Adaptive-Elbow Graph Traversal for Schema Retrieval in Text-to-SQL**|Fabio Picariello et.al.|[2611.20979v1](http://arxiv.org/abs/2611.20979v1)|null|
 |**2026-11-16 09:51:56**|**QuarkDB: A Hybrid Database System for Quantum Data Management**|Wenrui Zhang et.al.|[2611.20807v1](http://arxiv.org/abs/2611.20807v1)|null|
-|**2026-11-16 04:36:07**|**Optimizing Query Decomposition for Reliable Validation**|Shuo Zhang et.al.|[2611.20511v1](http://arxiv.org/abs/2611.20511v1)|null|
-|**2026-11-13 15:49:41**|**MEM-SQL: Memory-Empowered Text-to-SQL**|Xiaoqi Wang et.al.|[2611.18338v1](http://arxiv.org/abs/2611.18338v1)|null|
-|**2026-11-13 05:44:08**|**LuthorSQL: A One-Pass Text-to-SQL Model as System 1 for a Slower LLM Agent**|Ibrahim Memon et.al.|[2611.17780v1](http://arxiv.org/abs/2611.17780v1)|[link](https://github.com/IAMIbrahimmemon/luthorsql)|
-|**2026-11-12 18:56:22**|**Where LLM Agents Get Stuck Debugging Databases: Access More Than Reasoning**|Gustavo Pinto et.al.|[2611.17304v1](http://arxiv.org/abs/2611.17304v1)|null|
