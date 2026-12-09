@@ -2,6 +2,7 @@
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-08 14:32:51**|**Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable**|Emily Cheyne et.al.|[2612.13280v1](http://arxiv.org/abs/2612.13280v1)|null|
 |**2026-12-07 18:54:03**|**Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL**|Arjun Rao et.al.|[2612.11688v1](http://arxiv.org/abs/2612.11688v1)|null|
 |**2026-12-07 10:01:10**|**Inferring person-specific physiological controllers from gait and using them to predict changes with a body-aware CVAE**|Giacomo Severini et.al.|[2612.10739v1](http://arxiv.org/abs/2612.10739v1)|null|
 |**2026-12-06 23:08:09**|**Learning from Failed Branches for Conflict-Driven Test-Time Reasoning**|Xin Zhang et.al.|[2612.10089v1](http://arxiv.org/abs/2612.10089v1)|null|
@@ -31,4 +32,3 @@
 |**2026-11-17 07:15:00**|**ML-IAM v1.0: Emulating Integrated Assessment Models With Machine Learning**|Yen Shin et.al.|[2611.35003v1](http://arxiv.org/abs/2611.35003v1)|null|
 |**2026-11-17 06:10:32**|**OfficePrism: Benchmarking Agents on Single-Domain Operations Across Enterprise Business Functions**|Hanfeng Liu et.al.|[2611.22262v1](http://arxiv.org/abs/2611.22262v1)|null|
 |**2026-11-16 12:14:15**|**Adaptive-Elbow Graph Traversal for Schema Retrieval in Text-to-SQL**|Fabio Picariello et.al.|[2611.20979v1](http://arxiv.org/abs/2611.20979v1)|null|
-|**2026-11-16 09:51:56**|**QuarkDB: A Hybrid Database System for Quantum Data Management**|Wenrui Zhang et.al.|[2611.20807v1](http://arxiv.org/abs/2611.20807v1)|null|

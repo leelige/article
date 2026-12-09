@@ -2,6 +2,7 @@
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-08 11:42:08**|**PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search**|Siyuan Liang et.al.|[2612.12994v1](http://arxiv.org/abs/2612.12994v1)|null|
 |**2026-12-04 15:40:01**|**Towards an atomistic foundation model for atmospheric aerosol nucleation**|Yongjian Lian et.al.|[2612.07673v1](http://arxiv.org/abs/2612.07673v1)|null|
 |**2026-12-04 11:53:01**|**Embedding Metagenomes via Parameter-Efficient Fine-Tuning**|Theo Karaboghossian et.al.|[2612.07352v1](http://arxiv.org/abs/2612.07352v1)|null|
 |**2026-12-04 04:46:32**|**Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL**|Qin Wang et.al.|[2612.06867v1](http://arxiv.org/abs/2612.06867v1)|null|
@@ -31,4 +32,3 @@
 |**2026-11-02 01:37:47**|**Mixed-Type Relational Database Synthesis with Graph-Prompted Language Model**|Yuxiang Sun et.al.|[2611.02373v1](http://arxiv.org/abs/2611.02373v1)|null|
 |**2026-10-30 15:56:54**|**Generative Design and Graph Neural Network Screening of Novel Bimetallic Alloy Catalysts for the Hydrogen Evolution Reaction**|Vipin Kurian Elavunkel et.al.|[2610.41932v1](http://arxiv.org/abs/2610.41932v1)|null|
 |**2026-10-30 13:58:22**|**CypherGuard: Database-Grounded Correction for Reliable Text-to-Cypher**|Zebin Chen et.al.|[2610.41755v1](http://arxiv.org/abs/2610.41755v1)|null|
-|**2026-10-30 13:45:49**|**Reimagining Text-to-SQL: A Survey of Large Language Model Architectures and Strategies**|Shikhar Dave et.al.|[2611.00171v1](http://arxiv.org/abs/2611.00171v1)|null|

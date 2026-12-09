@@ -1,11 +1,12 @@
 # arxiv-daily
- 自动更新 @ 2026-12-09 03:51:22 Asia/Shanghai
+ 自动更新 @ 2026-12-10 06:51:13 Asia/Shanghai
 
 ## Cost Model
 
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-08 14:32:51**|**Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable**|Emily Cheyne et.al.|[2612.13280v1](http://arxiv.org/abs/2612.13280v1)|null|
 |**2026-12-07 18:54:03**|**Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL**|Arjun Rao et.al.|[2612.11688v1](http://arxiv.org/abs/2612.11688v1)|null|
 |**2026-12-07 10:01:10**|**Inferring person-specific physiological controllers from gait and using them to predict changes with a body-aware CVAE**|Giacomo Severini et.al.|[2612.10739v1](http://arxiv.org/abs/2612.10739v1)|null|
 |**2026-12-06 23:08:09**|**Learning from Failed Branches for Conflict-Driven Test-Time Reasoning**|Xin Zhang et.al.|[2612.10089v1](http://arxiv.org/abs/2612.10089v1)|null|
@@ -35,13 +36,13 @@
 |**2026-11-17 07:15:00**|**ML-IAM v1.0: Emulating Integrated Assessment Models With Machine Learning**|Yen Shin et.al.|[2611.35003v1](http://arxiv.org/abs/2611.35003v1)|null|
 |**2026-11-17 06:10:32**|**OfficePrism: Benchmarking Agents on Single-Domain Operations Across Enterprise Business Functions**|Hanfeng Liu et.al.|[2611.22262v1](http://arxiv.org/abs/2611.22262v1)|null|
 |**2026-11-16 12:14:15**|**Adaptive-Elbow Graph Traversal for Schema Retrieval in Text-to-SQL**|Fabio Picariello et.al.|[2611.20979v1](http://arxiv.org/abs/2611.20979v1)|null|
-|**2026-11-16 09:51:56**|**QuarkDB: A Hybrid Database System for Quantum Data Management**|Wenrui Zhang et.al.|[2611.20807v1](http://arxiv.org/abs/2611.20807v1)|null|
 
 ## Knob Tuning
 
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-08 12:23:38**|**Does Curvature Make a Hyperbolic GAN Generator Robust to Noise?**|Lukáš Jochymek et.al.|[2612.13061v1](http://arxiv.org/abs/2612.13061v1)|null|
 |**2026-12-06 11:20:15**|**When There Is No Task: The Default Assistant Mode of Instruction-Tuned LLMs**|Changshen Han et.al.|[2612.09633v1](http://arxiv.org/abs/2612.09633v1)|null|
 |**2026-12-05 08:48:59**|**Interlayer Coupling as a Tuning Knob for Quadrupole Topology and Nodal Transitions in Stacked Benalcazar-Bernevig-Hughes Lattices**|Jiaqin Geng et.al.|[2612.08701v1](http://arxiv.org/abs/2612.08701v1)|null|
 |**2026-12-04 13:20:19**|**All-electrical quantum control of a silicon MOS qubit array via intrinsic spin-orbit coupling**|Noah D. Johnson et.al.|[2612.07449v1](http://arxiv.org/abs/2612.07449v1)|null|
@@ -71,13 +72,13 @@
 |**2026-09-13 14:00:06**|**Preparation of Multimode NOON States via Floquet-Engineered Conditional Chiral Excitation**|Mengxue Li et.al.|[2609.14524v1](http://arxiv.org/abs/2609.14524v1)|null|
 |**2026-09-09 03:27:51**|**PELM: Power Efficient On-Device LLM Inference with Speculative Decoding and Dynamic Voltage Frequency Scaling**|Weisi Yang et.al.|[2609.09662v1](http://arxiv.org/abs/2609.09662v1)|[link](https://github.com/imec-nu/PELM)|
 |**2026-09-08 20:21:23**|**Quantum Phase Transitions and Fractional Quantized Anomalous Hall Insulators in Rhombohedral Graphene**|Zach Hadjri et.al.|[2609.09422v1](http://arxiv.org/abs/2609.09422v1)|null|
-|**2026-09-08 01:27:19**|**Tunable topological narrow bands in twisted bilayer-trilayer graphene**|Dong Wang et.al.|[2609.08104v1](http://arxiv.org/abs/2609.08104v1)|null|
 
 ## Database Tuning
 
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-08 11:42:08**|**PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search**|Siyuan Liang et.al.|[2612.12994v1](http://arxiv.org/abs/2612.12994v1)|null|
 |**2026-12-04 15:40:01**|**Towards an atomistic foundation model for atmospheric aerosol nucleation**|Yongjian Lian et.al.|[2612.07673v1](http://arxiv.org/abs/2612.07673v1)|null|
 |**2026-12-04 11:53:01**|**Embedding Metagenomes via Parameter-Efficient Fine-Tuning**|Theo Karaboghossian et.al.|[2612.07352v1](http://arxiv.org/abs/2612.07352v1)|null|
 |**2026-12-04 04:46:32**|**Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL**|Qin Wang et.al.|[2612.06867v1](http://arxiv.org/abs/2612.06867v1)|null|
@@ -107,4 +108,3 @@
 |**2026-11-02 01:37:47**|**Mixed-Type Relational Database Synthesis with Graph-Prompted Language Model**|Yuxiang Sun et.al.|[2611.02373v1](http://arxiv.org/abs/2611.02373v1)|null|
 |**2026-10-30 15:56:54**|**Generative Design and Graph Neural Network Screening of Novel Bimetallic Alloy Catalysts for the Hydrogen Evolution Reaction**|Vipin Kurian Elavunkel et.al.|[2610.41932v1](http://arxiv.org/abs/2610.41932v1)|null|
 |**2026-10-30 13:58:22**|**CypherGuard: Database-Grounded Correction for Reliable Text-to-Cypher**|Zebin Chen et.al.|[2610.41755v1](http://arxiv.org/abs/2610.41755v1)|null|
-|**2026-10-30 13:45:49**|**Reimagining Text-to-SQL: A Survey of Large Language Model Architectures and Strategies**|Shikhar Dave et.al.|[2611.00171v1](http://arxiv.org/abs/2611.00171v1)|null|
