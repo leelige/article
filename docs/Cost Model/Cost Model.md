@@ -28,7 +28,7 @@
 |**2026-11-23 11:40:54**|**Nonequilibrium Dynamics of R-loop Formation in the CRISPR-Cas9 System**|Yu Liu et.al.|[2611.30527v1](http://arxiv.org/abs/2611.30527v1)|null|
 |**2026-11-20 15:25:07**|**A Cognitive Agentic AI Framework for Interactive Process Analysis and Optimization**|Trung Ngoc Trinha et.al.|[2611.27725v1](http://arxiv.org/abs/2611.27725v1)|null|
 |**2026-11-19 02:13:01**|**Efficient Privacy-Preserving High-Dimensional Approximate Nearest Neighbor Search**|Lyu Xu et.al.|[2611.25374v1](http://arxiv.org/abs/2611.25374v1)|null|
-|**2026-11-18 12:26:30**|**RespCCT and FreqCCT: Compact, Explainable and Cost-Aware Convolutional Transformers for Multi-Class Respiratory Disease Classification**|Auntor Chakma et.al.|[2611.24323v1](http://arxiv.org/abs/2611.24323v1)|null|
+|**2026-11-18 12:26:30**|**RespCCT and FreqCCT: Compact, Explainable and Cost-Aware Convolutional Transformers for Multi-Class Respiratory Disease Classification**|Auntor Chakma et.al.|[2611.24323v2](http://arxiv.org/abs/2611.24323v2)|null|
 |**2026-11-17 07:15:00**|**ML-IAM v1.0: Emulating Integrated Assessment Models With Machine Learning**|Yen Shin et.al.|[2611.35003v1](http://arxiv.org/abs/2611.35003v1)|null|
 |**2026-11-17 06:10:32**|**OfficePrism: Benchmarking Agents on Single-Domain Operations Across Enterprise Business Functions**|Hanfeng Liu et.al.|[2611.22262v1](http://arxiv.org/abs/2611.22262v1)|null|
 |**2026-11-16 12:14:15**|**Adaptive-Elbow Graph Traversal for Schema Retrieval in Text-to-SQL**|Fabio Picariello et.al.|[2611.20979v1](http://arxiv.org/abs/2611.20979v1)|null|
