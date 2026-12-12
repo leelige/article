@@ -2,6 +2,7 @@
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-10 12:46:48**|**SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time**|Junsheng Ding et.al.|[2612.16675v1](http://arxiv.org/abs/2612.16675v1)|null|
 |**2026-12-08 12:23:38**|**Does Curvature Make a Hyperbolic GAN Generator Robust to Noise?**|Lukáš Jochymek et.al.|[2612.13061v1](http://arxiv.org/abs/2612.13061v1)|null|
 |**2026-12-06 11:20:15**|**When There Is No Task: The Default Assistant Mode of Instruction-Tuned LLMs**|Changshen Han et.al.|[2612.09633v1](http://arxiv.org/abs/2612.09633v1)|null|
 |**2026-12-05 08:48:59**|**Interlayer Coupling as a Tuning Knob for Quadrupole Topology and Nodal Transitions in Stacked Benalcazar-Bernevig-Hughes Lattices**|Jiaqin Geng et.al.|[2612.08701v1](http://arxiv.org/abs/2612.08701v1)|null|
@@ -31,4 +32,3 @@
 |**2026-09-21 11:26:46**|**Spin-Exchange Induced Confinement of Correlated Bound States in the Continuum**|Kai Chen et.al.|[2609.24429v2](http://arxiv.org/abs/2609.24429v2)|null|
 |**2026-09-13 14:00:06**|**Preparation of Multimode NOON States via Floquet-Engineered Conditional Chiral Excitation**|Mengxue Li et.al.|[2609.14524v1](http://arxiv.org/abs/2609.14524v1)|null|
 |**2026-09-09 03:27:51**|**PELM: Power Efficient On-Device LLM Inference with Speculative Decoding and Dynamic Voltage Frequency Scaling**|Weisi Yang et.al.|[2609.09662v1](http://arxiv.org/abs/2609.09662v1)|[link](https://github.com/imec-nu/PELM)|
-|**2026-09-08 20:21:23**|**Quantum Phase Transitions and Fractional Quantized Anomalous Hall Insulators in Rhombohedral Graphene**|Zach Hadjri et.al.|[2609.09422v1](http://arxiv.org/abs/2609.09422v1)|null|

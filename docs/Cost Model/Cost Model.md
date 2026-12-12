@@ -2,6 +2,8 @@
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-10 18:17:41**|**TFA: Adapting Tabular Foundation Models for Query Execution Time Prediction**|Dapeng Yin et.al.|[2612.17238v1](http://arxiv.org/abs/2612.17238v1)|null|
+|**2026-12-10 12:12:41**|**HESTIA: Storage-Centric Algorithm-Hardware Co-Design for Efficient Query Processing on Homomorphically Encrypted Databases**|Mayank Kabra et.al.|[2612.16627v1](http://arxiv.org/abs/2612.16627v1)|null|
 |**2026-12-08 14:32:51**|**Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable**|Emily Cheyne et.al.|[2612.13280v1](http://arxiv.org/abs/2612.13280v1)|null|
 |**2026-12-07 18:54:03**|**Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL**|Arjun Rao et.al.|[2612.11688v1](http://arxiv.org/abs/2612.11688v1)|null|
 |**2026-12-07 10:01:10**|**Inferring person-specific physiological controllers from gait and using them to predict changes with a body-aware CVAE**|Giacomo Severini et.al.|[2612.10739v1](http://arxiv.org/abs/2612.10739v1)|null|
@@ -30,5 +32,3 @@
 |**2026-11-19 02:13:01**|**Efficient Privacy-Preserving High-Dimensional Approximate Nearest Neighbor Search**|Lyu Xu et.al.|[2611.25374v1](http://arxiv.org/abs/2611.25374v1)|null|
 |**2026-11-18 12:26:30**|**RespCCT and FreqCCT: Compact, Explainable and Cost-Aware Convolutional Transformers for Multi-Class Respiratory Disease Classification**|Auntor Chakma et.al.|[2611.24323v2](http://arxiv.org/abs/2611.24323v2)|null|
 |**2026-11-17 07:15:00**|**ML-IAM v1.0: Emulating Integrated Assessment Models With Machine Learning**|Yen Shin et.al.|[2611.35003v1](http://arxiv.org/abs/2611.35003v1)|null|
-|**2026-11-17 06:10:32**|**OfficePrism: Benchmarking Agents on Single-Domain Operations Across Enterprise Business Functions**|Hanfeng Liu et.al.|[2611.22262v1](http://arxiv.org/abs/2611.22262v1)|null|
-|**2026-11-16 12:14:15**|**Adaptive-Elbow Graph Traversal for Schema Retrieval in Text-to-SQL**|Fabio Picariello et.al.|[2611.20979v1](http://arxiv.org/abs/2611.20979v1)|null|
