@@ -1,11 +1,14 @@
 # arxiv-daily
- 自动更新 @ 2026-12-14 07:16:48 Asia/Shanghai
+ 自动更新 @ 2026-12-15 12:10:04 Asia/Shanghai
 
 ## Cost Model
 
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-13 14:26:10**|**Quantifying Layered Security Overhead in Explainable Machine Learning Fraud Detection Systems**|Moulay Ali El Idrissi et.al.|[2612.20808v1](http://arxiv.org/abs/2612.20808v1)|null|
+|**2026-12-12 14:38:25**|**CHIEF: Cost-Efficient Hybrid Text-to-Query Execution-in-the-loop Framework over EHR Tables and Clinical Notes**|Wenlong Zhang et.al.|[2612.20006v1](http://arxiv.org/abs/2612.20006v1)|null|
+|**2026-12-11 15:24:13**|**Machine-Checking Two Years of Database Theory Complexity Results, with Logic and with Machines**|Pierre Senellart et.al.|[2612.18682v1](http://arxiv.org/abs/2612.18682v1)|null|
 |**2026-12-10 18:17:41**|**TFA: Adapting Tabular Foundation Models for Query Execution Time Prediction**|Dapeng Yin et.al.|[2612.17238v1](http://arxiv.org/abs/2612.17238v1)|null|
 |**2026-12-10 12:12:41**|**HESTIA: Storage-Centric Algorithm-Hardware Co-Design for Efficient Query Processing on Homomorphically Encrypted Databases**|Mayank Kabra et.al.|[2612.16627v1](http://arxiv.org/abs/2612.16627v1)|null|
 |**2026-12-08 14:32:51**|**Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable**|Emily Cheyne et.al.|[2612.13280v1](http://arxiv.org/abs/2612.13280v1)|null|
@@ -33,9 +36,6 @@
 |**2026-11-23 23:14:41**|**LimoBench: How Street Smart Are Large Language Models?**|Gautam Choudhary et.al.|[2611.31682v1](http://arxiv.org/abs/2611.31682v1)|null|
 |**2026-11-23 11:40:54**|**Nonequilibrium Dynamics of R-loop Formation in the CRISPR-Cas9 System**|Yu Liu et.al.|[2611.30527v1](http://arxiv.org/abs/2611.30527v1)|null|
 |**2026-11-20 15:25:07**|**A Cognitive Agentic AI Framework for Interactive Process Analysis and Optimization**|Trung Ngoc Trinha et.al.|[2611.27725v1](http://arxiv.org/abs/2611.27725v1)|null|
-|**2026-11-19 02:13:01**|**Efficient Privacy-Preserving High-Dimensional Approximate Nearest Neighbor Search**|Lyu Xu et.al.|[2611.25374v1](http://arxiv.org/abs/2611.25374v1)|null|
-|**2026-11-18 12:26:30**|**RespCCT and FreqCCT: Compact, Explainable and Cost-Aware Convolutional Transformers for Multi-Class Respiratory Disease Classification**|Auntor Chakma et.al.|[2611.24323v2](http://arxiv.org/abs/2611.24323v2)|null|
-|**2026-11-17 07:15:00**|**ML-IAM v1.0: Emulating Integrated Assessment Models With Machine Learning**|Yen Shin et.al.|[2611.35003v1](http://arxiv.org/abs/2611.35003v1)|null|
 
 ## Knob Tuning
 
@@ -78,11 +78,13 @@
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-12 21:28:46**|**From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs**|Ayush Agarwal et.al.|[2612.20252v1](http://arxiv.org/abs/2612.20252v1)|null|
+|**2026-12-12 16:55:30**|**XCoil: Stellarator coil optimization with thousand-fold speedups**|Pedro F. Gil et.al.|[2612.20118v1](http://arxiv.org/abs/2612.20118v1)|null|
+|**2026-12-11 01:20:20**|**Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings**|Xingyue Fu et.al.|[2612.17833v1](http://arxiv.org/abs/2612.17833v1)|null|
 |**2026-12-10 18:17:41**|**TFA: Adapting Tabular Foundation Models for Query Execution Time Prediction**|Dapeng Yin et.al.|[2612.17238v1](http://arxiv.org/abs/2612.17238v1)|null|
 |**2026-12-10 14:57:05**|**Large Language Models in Historical Studies: From Short Answer Scoring to Subject Indexing**|Georg Hofmann et.al.|[2612.16875v1](http://arxiv.org/abs/2612.16875v1)|null|
 |**2026-12-10 06:20:08**|**EEG-Based Four-Level Fear Classification: Protocol-Dependent Performance and Variability in Few-Trial Personalization**|Masato Sugata et.al.|[2612.16205v1](http://arxiv.org/abs/2612.16205v1)|null|
 |**2026-12-09 08:48:29**|**Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials**|Abhishek Ojha et.al.|[2612.14588v1](http://arxiv.org/abs/2612.14588v1)|null|
-|**2026-12-08 11:42:08**|**PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search**|Siyuan Liang et.al.|[2612.12994v1](http://arxiv.org/abs/2612.12994v1)|null|
 |**2026-12-04 15:40:01**|**Towards an atomistic foundation model for atmospheric aerosol nucleation**|Yongjian Lian et.al.|[2612.07673v1](http://arxiv.org/abs/2612.07673v1)|null|
 |**2026-12-04 11:53:01**|**Embedding Metagenomes via Parameter-Efficient Fine-Tuning**|Theo Karaboghossian et.al.|[2612.07352v1](http://arxiv.org/abs/2612.07352v1)|null|
 |**2026-12-04 04:46:32**|**Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL**|Qin Wang et.al.|[2612.06867v1](http://arxiv.org/abs/2612.06867v1)|null|
@@ -102,9 +104,7 @@
 |**2026-11-24 03:07:21**|**No Fixed Configuration Is Best: Context- and Cost-Aware Tuning of LLM Pipelines, with an Application to Schema Matching and Mapping**|Gokhan Kirlik et.al.|[2611.31864v1](http://arxiv.org/abs/2611.31864v1)|null|
 |**2026-11-23 09:52:02**|**Trustworthy Speech-Based Autism Screening under Class Imbalance with Uncertainty-Aware HuBERT Ensembles**|Nihel Loubna Ghennani et.al.|[2611.30390v1](http://arxiv.org/abs/2611.30390v1)|null|
 |**2026-11-19 19:20:36**|**TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator**|Moritz Pötzsch et.al.|[2611.26722v1](http://arxiv.org/abs/2611.26722v1)|[link](https://github.com/tum-ai/toumaii-gen)|
-|**2026-11-18 12:26:30**|**RespCCT and FreqCCT: Compact, Explainable and Cost-Aware Convolutional Transformers for Multi-Class Respiratory Disease Classification**|Auntor Chakma et.al.|[2611.24323v2](http://arxiv.org/abs/2611.24323v2)|null|
+|**2026-11-18 12:26:30**|**RespCCT and FreqCCT: Compact, Explainable and Cost-Aware Convolutional Transformers for Multi-Class Respiratory Disease Classification**|Auntor Chakma et.al.|[2611.24323v3](http://arxiv.org/abs/2611.24323v3)|null|
 |**2026-11-09 17:18:21**|**NIFT-SQL: Customer-Supervised Table Scoring for Enterprise Text-to-SQL Retrieval**|Arjun Rao et.al.|[2611.12731v1](http://arxiv.org/abs/2611.12731v1)|null|
 |**2026-11-06 16:55:37**|**ICare-DT: a digital twin for continuous forecasting of intensive care patients**|Yanke Li et.al.|[2611.09712v1](http://arxiv.org/abs/2611.09712v1)|null|
 |**2026-11-05 07:30:55**|**Per-Query Recall Guarantees for Approximate Nearest Neighbor Search in Dynamic Vector Databases**|Woong-Kee Loh et.al.|[2611.07579v2](http://arxiv.org/abs/2611.07579v2)|null|
-|**2026-11-04 03:30:47**|**When Is One Query per Template Enough? Adapting Learned Cost Models to New Hardware**|Krish Patel et.al.|[2611.05892v1](http://arxiv.org/abs/2611.05892v1)|null|
-|**2026-11-03 17:48:42**|**NovoCRF: Globally Normalized De Novo Peptide Sequencing on a Prefix-Mass Lattice**|Rui Qiao et.al.|[2611.05260v3](http://arxiv.org/abs/2611.05260v3)|null|
