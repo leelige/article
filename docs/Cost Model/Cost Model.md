@@ -2,6 +2,7 @@
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-15 05:49:53**|**Quantum Range Query for Spatial--Temporal--Semantic Trajectory Data with LLM-Enriched Place Summaries**|Hao Li et.al.|[2612.23792v1](http://arxiv.org/abs/2612.23792v1)|null|
 |**2026-12-13 14:26:10**|**Quantifying Layered Security Overhead in Explainable Machine Learning Fraud Detection Systems**|Moulay Ali El Idrissi et.al.|[2612.20808v1](http://arxiv.org/abs/2612.20808v1)|null|
 |**2026-12-12 14:38:25**|**CHIEF: Cost-Efficient Hybrid Text-to-Query Execution-in-the-loop Framework over EHR Tables and Clinical Notes**|Wenlong Zhang et.al.|[2612.20006v1](http://arxiv.org/abs/2612.20006v1)|null|
 |**2026-12-11 15:24:13**|**Machine-Checking Two Years of Database Theory Complexity Results, with Logic and with Machines**|Pierre Senellart et.al.|[2612.18682v1](http://arxiv.org/abs/2612.18682v1)|null|
@@ -31,4 +32,3 @@
 |**2026-11-25 08:39:42**|**Will national renewable costs continue declining?**|C. Lennart Baumgärtner et.al.|[2611.33978v1](http://arxiv.org/abs/2611.33978v1)|null|
 |**2026-11-23 23:14:41**|**LimoBench: How Street Smart Are Large Language Models?**|Gautam Choudhary et.al.|[2611.31682v1](http://arxiv.org/abs/2611.31682v1)|null|
 |**2026-11-23 11:40:54**|**Nonequilibrium Dynamics of R-loop Formation in the CRISPR-Cas9 System**|Yu Liu et.al.|[2611.30527v1](http://arxiv.org/abs/2611.30527v1)|null|
-|**2026-11-20 15:25:07**|**A Cognitive Agentic AI Framework for Interactive Process Analysis and Optimization**|Trung Ngoc Trinha et.al.|[2611.27725v1](http://arxiv.org/abs/2611.27725v1)|null|

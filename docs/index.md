@@ -1,11 +1,12 @@
 # arxiv-daily
- 自动更新 @ 2026-12-15 12:10:04 Asia/Shanghai
+ 自动更新 @ 2026-12-16 11:17:06 Asia/Shanghai
 
 ## Cost Model
 
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-15 05:49:53**|**Quantum Range Query for Spatial--Temporal--Semantic Trajectory Data with LLM-Enriched Place Summaries**|Hao Li et.al.|[2612.23792v1](http://arxiv.org/abs/2612.23792v1)|null|
 |**2026-12-13 14:26:10**|**Quantifying Layered Security Overhead in Explainable Machine Learning Fraud Detection Systems**|Moulay Ali El Idrissi et.al.|[2612.20808v1](http://arxiv.org/abs/2612.20808v1)|null|
 |**2026-12-12 14:38:25**|**CHIEF: Cost-Efficient Hybrid Text-to-Query Execution-in-the-loop Framework over EHR Tables and Clinical Notes**|Wenlong Zhang et.al.|[2612.20006v1](http://arxiv.org/abs/2612.20006v1)|null|
 |**2026-12-11 15:24:13**|**Machine-Checking Two Years of Database Theory Complexity Results, with Logic and with Machines**|Pierre Senellart et.al.|[2612.18682v1](http://arxiv.org/abs/2612.18682v1)|null|
@@ -35,16 +36,18 @@
 |**2026-11-25 08:39:42**|**Will national renewable costs continue declining?**|C. Lennart Baumgärtner et.al.|[2611.33978v1](http://arxiv.org/abs/2611.33978v1)|null|
 |**2026-11-23 23:14:41**|**LimoBench: How Street Smart Are Large Language Models?**|Gautam Choudhary et.al.|[2611.31682v1](http://arxiv.org/abs/2611.31682v1)|null|
 |**2026-11-23 11:40:54**|**Nonequilibrium Dynamics of R-loop Formation in the CRISPR-Cas9 System**|Yu Liu et.al.|[2611.30527v1](http://arxiv.org/abs/2611.30527v1)|null|
-|**2026-11-20 15:25:07**|**A Cognitive Agentic AI Framework for Interactive Process Analysis and Optimization**|Trung Ngoc Trinha et.al.|[2611.27725v1](http://arxiv.org/abs/2611.27725v1)|null|
 
 ## Knob Tuning
 
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-15 11:04:01**|**Qubit Spin Chains with Synaptic Depression: Dynamical Control of State Transfer**|Xavier Laurent et.al.|[2612.24233v1](http://arxiv.org/abs/2612.24233v1)|null|
+|**2026-12-15 07:17:51**|**Let the Signal Set the Pace: Workload-Agnostic Adaptive Sampling**|Matteo Franzil et.al.|[2612.23904v1](http://arxiv.org/abs/2612.23904v1)|null|
+|**2026-12-14 19:00:05**|**Hund's coupling in SU(N)$\times$SU(M) Hubbard models at Van Hove filling: parquet and truncated-unity renormalization group**|Hannes Braun et.al.|[2612.23148v1](http://arxiv.org/abs/2612.23148v1)|null|
 |**2026-12-10 12:46:48**|**SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time**|Junsheng Ding et.al.|[2612.16675v1](http://arxiv.org/abs/2612.16675v1)|null|
 |**2026-12-08 12:23:38**|**Does Curvature Make a Hyperbolic GAN Generator Robust to Noise?**|Lukáš Jochymek et.al.|[2612.13061v1](http://arxiv.org/abs/2612.13061v1)|null|
-|**2026-12-06 11:20:15**|**When There Is No Task: The Default Assistant Mode of Instruction-Tuned LLMs**|Changshen Han et.al.|[2612.09633v1](http://arxiv.org/abs/2612.09633v1)|null|
+|**2026-12-06 11:20:15**|**When There Is No Task: The Default Assistant Mode of Instruction-Tuned LLMs**|Changshen Han et.al.|[2612.09633v2](http://arxiv.org/abs/2612.09633v2)|null|
 |**2026-12-05 08:48:59**|**Interlayer Coupling as a Tuning Knob for Quadrupole Topology and Nodal Transitions in Stacked Benalcazar-Bernevig-Hughes Lattices**|Jiaqin Geng et.al.|[2612.08701v1](http://arxiv.org/abs/2612.08701v1)|null|
 |**2026-12-04 13:20:19**|**All-electrical quantum control of a silicon MOS qubit array via intrinsic spin-orbit coupling**|Noah D. Johnson et.al.|[2612.07449v1](http://arxiv.org/abs/2612.07449v1)|null|
 |**2026-12-01 19:12:52**|**fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding**|Daniel Gilo et.al.|[2612.02632v1](http://arxiv.org/abs/2612.02632v1)|null|
@@ -69,9 +72,6 @@
 |**2026-09-29 12:43:03**|**Topological Hall Effect Induced by Chiral Spin Textures at the Ferroelectric/Ferromagnetic Interface**|Jingkuan Xiao et.al.|[2609.37406v1](http://arxiv.org/abs/2609.37406v1)|null|
 |**2026-09-29 02:41:29**|**Multicomponent anyons in one-dimensional optical lattices**|Sagarika Basak et.al.|[2609.36554v2](http://arxiv.org/abs/2609.36554v2)|null|
 |**2026-09-24 08:27:35**|**Schedules Are Solvable Symbols: Tuning-Free Compilation of Tile Programs on Dataflow Architectures**|Heru Wang et.al.|[2609.29219v1](http://arxiv.org/abs/2609.29219v1)|null|
-|**2026-09-21 11:26:46**|**Spin-Exchange Induced Confinement of Correlated Bound States in the Continuum**|Kai Chen et.al.|[2609.24429v2](http://arxiv.org/abs/2609.24429v2)|null|
-|**2026-09-13 14:00:06**|**Preparation of Multimode NOON States via Floquet-Engineered Conditional Chiral Excitation**|Mengxue Li et.al.|[2609.14524v1](http://arxiv.org/abs/2609.14524v1)|null|
-|**2026-09-09 03:27:51**|**PELM: Power Efficient On-Device LLM Inference with Speculative Decoding and Dynamic Voltage Frequency Scaling**|Weisi Yang et.al.|[2609.09662v1](http://arxiv.org/abs/2609.09662v1)|[link](https://github.com/imec-nu/PELM)|
 
 ## Database Tuning
 
