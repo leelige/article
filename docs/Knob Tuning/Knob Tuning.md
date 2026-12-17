@@ -2,6 +2,7 @@
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-16 06:26:13**|**La$_{5}$Ni$_{4}$O$_{10}$: a four-layer stack of infinite-layer nickelates**|Yang Shen et.al.|[2612.25984v1](http://arxiv.org/abs/2612.25984v1)|null|
 |**2026-12-15 11:04:01**|**Qubit Spin Chains with Synaptic Depression: Dynamical Control of State Transfer**|Xavier Laurent et.al.|[2612.24233v1](http://arxiv.org/abs/2612.24233v1)|null|
 |**2026-12-15 07:17:51**|**Let the Signal Set the Pace: Workload-Agnostic Adaptive Sampling**|Matteo Franzil et.al.|[2612.23904v1](http://arxiv.org/abs/2612.23904v1)|null|
 |**2026-12-14 19:00:05**|**Hund's coupling in SU(N)$\times$SU(M) Hubbard models at Van Hove filling: parquet and truncated-unity renormalization group**|Hannes Braun et.al.|[2612.23148v1](http://arxiv.org/abs/2612.23148v1)|null|
@@ -31,4 +32,3 @@
 |**2026-10-05 23:53:31**|**Targeted search shows that random-device testing underestimates worst-case error in a simulated wave-based neural operator**|Samrendra Roy et.al.|[2610.07529v1](http://arxiv.org/abs/2610.07529v1)|null|
 |**2026-09-29 12:43:03**|**Topological Hall Effect Induced by Chiral Spin Textures at the Ferroelectric/Ferromagnetic Interface**|Jingkuan Xiao et.al.|[2609.37406v1](http://arxiv.org/abs/2609.37406v1)|null|
 |**2026-09-29 02:41:29**|**Multicomponent anyons in one-dimensional optical lattices**|Sagarika Basak et.al.|[2609.36554v2](http://arxiv.org/abs/2609.36554v2)|null|
-|**2026-09-24 08:27:35**|**Schedules Are Solvable Symbols: Tuning-Free Compilation of Tile Programs on Dataflow Architectures**|Heru Wang et.al.|[2609.29219v1](http://arxiv.org/abs/2609.29219v1)|null|

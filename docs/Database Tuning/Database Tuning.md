@@ -2,6 +2,7 @@
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-16 03:11:52**|**Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators**|Mouad Bakhkhakh et.al.|[2612.25808v1](http://arxiv.org/abs/2612.25808v1)|null|
 |**2026-12-12 21:28:46**|**From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs**|Ayush Agarwal et.al.|[2612.20252v1](http://arxiv.org/abs/2612.20252v1)|null|
 |**2026-12-12 16:55:30**|**XCoil: Stellarator coil optimization with thousand-fold speedups**|Pedro F. Gil et.al.|[2612.20118v1](http://arxiv.org/abs/2612.20118v1)|null|
 |**2026-12-11 01:20:20**|**Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings**|Xingyue Fu et.al.|[2612.17833v1](http://arxiv.org/abs/2612.17833v1)|null|
@@ -31,4 +32,3 @@
 |**2026-11-18 12:26:30**|**RespCCT and FreqCCT: Compact, Explainable and Cost-Aware Convolutional Transformers for Multi-Class Respiratory Disease Classification**|Auntor Chakma et.al.|[2611.24323v3](http://arxiv.org/abs/2611.24323v3)|null|
 |**2026-11-09 17:18:21**|**NIFT-SQL: Customer-Supervised Table Scoring for Enterprise Text-to-SQL Retrieval**|Arjun Rao et.al.|[2611.12731v1](http://arxiv.org/abs/2611.12731v1)|null|
 |**2026-11-06 16:55:37**|**ICare-DT: a digital twin for continuous forecasting of intensive care patients**|Yanke Li et.al.|[2611.09712v1](http://arxiv.org/abs/2611.09712v1)|null|
-|**2026-11-05 07:30:55**|**Per-Query Recall Guarantees for Approximate Nearest Neighbor Search in Dynamic Vector Databases**|Woong-Kee Loh et.al.|[2611.07579v2](http://arxiv.org/abs/2611.07579v2)|null|

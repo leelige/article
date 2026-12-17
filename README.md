@@ -1,11 +1,13 @@
 # arxiv-daily
- 自动更新 @ 2026-12-17 02:29:16 Asia/Shanghai
+ 自动更新 @ 2026-12-17 22:42:25 Asia/Shanghai
 
 ## Cost Model
 
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-16 11:38:57**|**OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks**|Martin Moesmann et.al.|[2612.26405v1](http://arxiv.org/abs/2612.26405v1)|null|
+|**2026-12-16 03:11:52**|**Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators**|Mouad Bakhkhakh et.al.|[2612.25808v1](http://arxiv.org/abs/2612.25808v1)|null|
 |**2026-12-15 05:49:53**|**Quantum Range Query for Spatial--Temporal--Semantic Trajectory Data with LLM-Enriched Place Summaries**|Hao Li et.al.|[2612.23792v1](http://arxiv.org/abs/2612.23792v1)|null|
 |**2026-12-13 14:26:10**|**Quantifying Layered Security Overhead in Explainable Machine Learning Fraud Detection Systems**|Moulay Ali El Idrissi et.al.|[2612.20808v1](http://arxiv.org/abs/2612.20808v1)|null|
 |**2026-12-12 14:38:25**|**CHIEF: Cost-Efficient Hybrid Text-to-Query Execution-in-the-loop Framework over EHR Tables and Clinical Notes**|Wenlong Zhang et.al.|[2612.20006v1](http://arxiv.org/abs/2612.20006v1)|null|
@@ -34,14 +36,13 @@
 |**2026-11-26 05:55:33**|**ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees**|Neil Marchant et.al.|[2611.35595v1](http://arxiv.org/abs/2611.35595v1)|null|
 |**2026-11-25 15:35:33**|**Physics-Guided Generative Modelling of Oxy-Combustion Flame Images: From Conditional LSGANs to Denoising Diffusion Models**|Imane Er-rabhi et.al.|[2611.34568v1](http://arxiv.org/abs/2611.34568v1)|null|
 |**2026-11-25 08:39:42**|**Will national renewable costs continue declining?**|C. Lennart Baumgärtner et.al.|[2611.33978v1](http://arxiv.org/abs/2611.33978v1)|null|
-|**2026-11-23 23:14:41**|**LimoBench: How Street Smart Are Large Language Models?**|Gautam Choudhary et.al.|[2611.31682v1](http://arxiv.org/abs/2611.31682v1)|null|
-|**2026-11-23 11:40:54**|**Nonequilibrium Dynamics of R-loop Formation in the CRISPR-Cas9 System**|Yu Liu et.al.|[2611.30527v1](http://arxiv.org/abs/2611.30527v1)|null|
 
 ## Knob Tuning
 
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-16 06:26:13**|**La$_{5}$Ni$_{4}$O$_{10}$: a four-layer stack of infinite-layer nickelates**|Yang Shen et.al.|[2612.25984v1](http://arxiv.org/abs/2612.25984v1)|null|
 |**2026-12-15 11:04:01**|**Qubit Spin Chains with Synaptic Depression: Dynamical Control of State Transfer**|Xavier Laurent et.al.|[2612.24233v1](http://arxiv.org/abs/2612.24233v1)|null|
 |**2026-12-15 07:17:51**|**Let the Signal Set the Pace: Workload-Agnostic Adaptive Sampling**|Matteo Franzil et.al.|[2612.23904v1](http://arxiv.org/abs/2612.23904v1)|null|
 |**2026-12-14 19:00:05**|**Hund's coupling in SU(N)$\times$SU(M) Hubbard models at Van Hove filling: parquet and truncated-unity renormalization group**|Hannes Braun et.al.|[2612.23148v1](http://arxiv.org/abs/2612.23148v1)|null|
@@ -71,13 +72,13 @@
 |**2026-10-05 23:53:31**|**Targeted search shows that random-device testing underestimates worst-case error in a simulated wave-based neural operator**|Samrendra Roy et.al.|[2610.07529v1](http://arxiv.org/abs/2610.07529v1)|null|
 |**2026-09-29 12:43:03**|**Topological Hall Effect Induced by Chiral Spin Textures at the Ferroelectric/Ferromagnetic Interface**|Jingkuan Xiao et.al.|[2609.37406v1](http://arxiv.org/abs/2609.37406v1)|null|
 |**2026-09-29 02:41:29**|**Multicomponent anyons in one-dimensional optical lattices**|Sagarika Basak et.al.|[2609.36554v2](http://arxiv.org/abs/2609.36554v2)|null|
-|**2026-09-24 08:27:35**|**Schedules Are Solvable Symbols: Tuning-Free Compilation of Tile Programs on Dataflow Architectures**|Heru Wang et.al.|[2609.29219v1](http://arxiv.org/abs/2609.29219v1)|null|
 
 ## Database Tuning
 
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-16 03:11:52**|**Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators**|Mouad Bakhkhakh et.al.|[2612.25808v1](http://arxiv.org/abs/2612.25808v1)|null|
 |**2026-12-12 21:28:46**|**From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs**|Ayush Agarwal et.al.|[2612.20252v1](http://arxiv.org/abs/2612.20252v1)|null|
 |**2026-12-12 16:55:30**|**XCoil: Stellarator coil optimization with thousand-fold speedups**|Pedro F. Gil et.al.|[2612.20118v1](http://arxiv.org/abs/2612.20118v1)|null|
 |**2026-12-11 01:20:20**|**Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings**|Xingyue Fu et.al.|[2612.17833v1](http://arxiv.org/abs/2612.17833v1)|null|
@@ -107,4 +108,3 @@
 |**2026-11-18 12:26:30**|**RespCCT and FreqCCT: Compact, Explainable and Cost-Aware Convolutional Transformers for Multi-Class Respiratory Disease Classification**|Auntor Chakma et.al.|[2611.24323v3](http://arxiv.org/abs/2611.24323v3)|null|
 |**2026-11-09 17:18:21**|**NIFT-SQL: Customer-Supervised Table Scoring for Enterprise Text-to-SQL Retrieval**|Arjun Rao et.al.|[2611.12731v1](http://arxiv.org/abs/2611.12731v1)|null|
 |**2026-11-06 16:55:37**|**ICare-DT: a digital twin for continuous forecasting of intensive care patients**|Yanke Li et.al.|[2611.09712v1](http://arxiv.org/abs/2611.09712v1)|null|
-|**2026-11-05 07:30:55**|**Per-Query Recall Guarantees for Approximate Nearest Neighbor Search in Dynamic Vector Databases**|Woong-Kee Loh et.al.|[2611.07579v2](http://arxiv.org/abs/2611.07579v2)|null|
