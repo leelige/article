@@ -2,6 +2,9 @@
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-17 10:48:15**|**AI-Powered Text-to-SQL System for Large Databases**|Mukesh Kumar Singh et.al.|[2612.28376v1](http://arxiv.org/abs/2612.28376v1)|null|
+|**2026-12-17 08:23:20**|**Exchange couplings of honeycomb Kitaev candidates from first principles: the role of the bridge angle**|Nicolas Tancogne-Dejean et.al.|[2612.28161v1](http://arxiv.org/abs/2612.28161v1)|null|
+|**2026-12-17 00:13:26**|**Reducing Communication and Comparisons in Block Nested-Loop Join**|Arian Dehnavizadeh Zardoshti et.al.|[2612.27673v1](http://arxiv.org/abs/2612.27673v1)|null|
 |**2026-12-16 11:38:57**|**OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks**|Martin Moesmann et.al.|[2612.26405v1](http://arxiv.org/abs/2612.26405v1)|null|
 |**2026-12-16 03:11:52**|**Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators**|Mouad Bakhkhakh et.al.|[2612.25808v1](http://arxiv.org/abs/2612.25808v1)|null|
 |**2026-12-15 05:49:53**|**Quantum Range Query for Spatial--Temporal--Semantic Trajectory Data with LLM-Enriched Place Summaries**|Hao Li et.al.|[2612.23792v1](http://arxiv.org/abs/2612.23792v1)|null|
@@ -29,6 +32,3 @@
 |**2026-11-28 13:52:26**|**Accelerated Discovery of Ultralow-Thermal-Conductivity Crystals via Structure-to-Property Prediction and Machine-Learning Interatomic Potentials**|Xiao-Qi Han et.al.|[2611.38832v1](http://arxiv.org/abs/2611.38832v1)|null|
 |**2026-11-27 21:32:44**|**Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL**|Sharath Chandra Kampili et.al.|[2611.38297v2](http://arxiv.org/abs/2611.38297v2)|null|
 |**2026-11-27 12:39:11**|**Value-grounded schema-graph reasoning for auditable Text-to-SQL in electronic medical records**|Weikuan Qiu et.al.|[2611.37363v1](http://arxiv.org/abs/2611.37363v1)|null|
-|**2026-11-26 05:55:33**|**ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees**|Neil Marchant et.al.|[2611.35595v1](http://arxiv.org/abs/2611.35595v1)|null|
-|**2026-11-25 15:35:33**|**Physics-Guided Generative Modelling of Oxy-Combustion Flame Images: From Conditional LSGANs to Denoising Diffusion Models**|Imane Er-rabhi et.al.|[2611.34568v1](http://arxiv.org/abs/2611.34568v1)|null|
-|**2026-11-25 08:39:42**|**Will national renewable costs continue declining?**|C. Lennart Baumgärtner et.al.|[2611.33978v1](http://arxiv.org/abs/2611.33978v1)|null|

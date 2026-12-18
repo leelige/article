@@ -1,11 +1,14 @@
 # arxiv-daily
- 自动更新 @ 2026-12-17 22:42:25 Asia/Shanghai
+ 自动更新 @ 2026-12-18 22:28:47 Asia/Shanghai
 
 ## Cost Model
 
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-17 10:48:15**|**AI-Powered Text-to-SQL System for Large Databases**|Mukesh Kumar Singh et.al.|[2612.28376v1](http://arxiv.org/abs/2612.28376v1)|null|
+|**2026-12-17 08:23:20**|**Exchange couplings of honeycomb Kitaev candidates from first principles: the role of the bridge angle**|Nicolas Tancogne-Dejean et.al.|[2612.28161v1](http://arxiv.org/abs/2612.28161v1)|null|
+|**2026-12-17 00:13:26**|**Reducing Communication and Comparisons in Block Nested-Loop Join**|Arian Dehnavizadeh Zardoshti et.al.|[2612.27673v1](http://arxiv.org/abs/2612.27673v1)|null|
 |**2026-12-16 11:38:57**|**OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks**|Martin Moesmann et.al.|[2612.26405v1](http://arxiv.org/abs/2612.26405v1)|null|
 |**2026-12-16 03:11:52**|**Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators**|Mouad Bakhkhakh et.al.|[2612.25808v1](http://arxiv.org/abs/2612.25808v1)|null|
 |**2026-12-15 05:49:53**|**Quantum Range Query for Spatial--Temporal--Semantic Trajectory Data with LLM-Enriched Place Summaries**|Hao Li et.al.|[2612.23792v1](http://arxiv.org/abs/2612.23792v1)|null|
@@ -33,9 +36,6 @@
 |**2026-11-28 13:52:26**|**Accelerated Discovery of Ultralow-Thermal-Conductivity Crystals via Structure-to-Property Prediction and Machine-Learning Interatomic Potentials**|Xiao-Qi Han et.al.|[2611.38832v1](http://arxiv.org/abs/2611.38832v1)|null|
 |**2026-11-27 21:32:44**|**Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL**|Sharath Chandra Kampili et.al.|[2611.38297v2](http://arxiv.org/abs/2611.38297v2)|null|
 |**2026-11-27 12:39:11**|**Value-grounded schema-graph reasoning for auditable Text-to-SQL in electronic medical records**|Weikuan Qiu et.al.|[2611.37363v1](http://arxiv.org/abs/2611.37363v1)|null|
-|**2026-11-26 05:55:33**|**ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees**|Neil Marchant et.al.|[2611.35595v1](http://arxiv.org/abs/2611.35595v1)|null|
-|**2026-11-25 15:35:33**|**Physics-Guided Generative Modelling of Oxy-Combustion Flame Images: From Conditional LSGANs to Denoising Diffusion Models**|Imane Er-rabhi et.al.|[2611.34568v1](http://arxiv.org/abs/2611.34568v1)|null|
-|**2026-11-25 08:39:42**|**Will national renewable costs continue declining?**|C. Lennart Baumgärtner et.al.|[2611.33978v1](http://arxiv.org/abs/2611.33978v1)|null|
 
 ## Knob Tuning
 
@@ -48,7 +48,7 @@
 |**2026-12-14 19:00:05**|**Hund's coupling in SU(N)$\times$SU(M) Hubbard models at Van Hove filling: parquet and truncated-unity renormalization group**|Hannes Braun et.al.|[2612.23148v1](http://arxiv.org/abs/2612.23148v1)|null|
 |**2026-12-10 12:46:48**|**SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time**|Junsheng Ding et.al.|[2612.16675v1](http://arxiv.org/abs/2612.16675v1)|null|
 |**2026-12-08 12:23:38**|**Does Curvature Make a Hyperbolic GAN Generator Robust to Noise?**|Lukáš Jochymek et.al.|[2612.13061v1](http://arxiv.org/abs/2612.13061v1)|null|
-|**2026-12-06 11:20:15**|**When There Is No Task: The Default Assistant Mode of Instruction-Tuned LLMs**|Changshen Han et.al.|[2612.09633v2](http://arxiv.org/abs/2612.09633v2)|null|
+|**2026-12-06 11:20:15**|**When There Is No Task: No-Task States and Their Relation to the Assistant Axis**|Changshen Han et.al.|[2612.09633v3](http://arxiv.org/abs/2612.09633v3)|null|
 |**2026-12-05 08:48:59**|**Interlayer Coupling as a Tuning Knob for Quadrupole Topology and Nodal Transitions in Stacked Benalcazar-Bernevig-Hughes Lattices**|Jiaqin Geng et.al.|[2612.08701v1](http://arxiv.org/abs/2612.08701v1)|null|
 |**2026-12-04 13:20:19**|**All-electrical quantum control of a silicon MOS qubit array via intrinsic spin-orbit coupling**|Noah D. Johnson et.al.|[2612.07449v1](http://arxiv.org/abs/2612.07449v1)|null|
 |**2026-12-01 19:12:52**|**fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding**|Daniel Gilo et.al.|[2612.02632v1](http://arxiv.org/abs/2612.02632v1)|null|
@@ -78,6 +78,8 @@
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-17 11:56:58**|**High-throughput Density Functional Theory screening of transparent ferromagnets**|Mauro Fava et.al.|[2612.28458v1](http://arxiv.org/abs/2612.28458v1)|null|
+|**2026-12-17 10:48:15**|**AI-Powered Text-to-SQL System for Large Databases**|Mukesh Kumar Singh et.al.|[2612.28376v1](http://arxiv.org/abs/2612.28376v1)|null|
 |**2026-12-16 03:11:52**|**Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators**|Mouad Bakhkhakh et.al.|[2612.25808v1](http://arxiv.org/abs/2612.25808v1)|null|
 |**2026-12-12 21:28:46**|**From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs**|Ayush Agarwal et.al.|[2612.20252v1](http://arxiv.org/abs/2612.20252v1)|null|
 |**2026-12-12 16:55:30**|**XCoil: Stellarator coil optimization with thousand-fold speedups**|Pedro F. Gil et.al.|[2612.20118v1](http://arxiv.org/abs/2612.20118v1)|null|
@@ -106,5 +108,3 @@
 |**2026-11-23 09:52:02**|**Trustworthy Speech-Based Autism Screening under Class Imbalance with Uncertainty-Aware HuBERT Ensembles**|Nihel Loubna Ghennani et.al.|[2611.30390v1](http://arxiv.org/abs/2611.30390v1)|null|
 |**2026-11-19 19:20:36**|**TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator**|Moritz Pötzsch et.al.|[2611.26722v1](http://arxiv.org/abs/2611.26722v1)|[link](https://github.com/tum-ai/toumaii-gen)|
 |**2026-11-18 12:26:30**|**RespCCT and FreqCCT: Compact, Explainable and Cost-Aware Convolutional Transformers for Multi-Class Respiratory Disease Classification**|Auntor Chakma et.al.|[2611.24323v3](http://arxiv.org/abs/2611.24323v3)|null|
-|**2026-11-09 17:18:21**|**NIFT-SQL: Customer-Supervised Table Scoring for Enterprise Text-to-SQL Retrieval**|Arjun Rao et.al.|[2611.12731v1](http://arxiv.org/abs/2611.12731v1)|null|
-|**2026-11-06 16:55:37**|**ICare-DT: a digital twin for continuous forecasting of intensive care patients**|Yanke Li et.al.|[2611.09712v1](http://arxiv.org/abs/2611.09712v1)|null|
