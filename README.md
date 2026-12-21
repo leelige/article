@@ -1,5 +1,5 @@
 # arxiv-daily
- 自动更新 @ 2026-12-20 21:53:02 Asia/Shanghai
+ 自动更新 @ 2026-12-22 01:21:08 Asia/Shanghai
 
 ## Cost Model
 
@@ -22,7 +22,7 @@
 |**2026-12-07 10:01:10**|**Inferring person-specific physiological controllers from gait and using them to predict changes with a body-aware CVAE**|Giacomo Severini et.al.|[2612.10739v1](http://arxiv.org/abs/2612.10739v1)|null|
 |**2026-12-06 23:08:09**|**Learning from Failed Branches for Conflict-Driven Test-Time Reasoning**|Xin Zhang et.al.|[2612.10089v1](http://arxiv.org/abs/2612.10089v1)|null|
 |**2026-12-05 07:22:30**|**Optimizing Quantum Measurement Shots**|Tong Li et.al.|[2612.08644v1](http://arxiv.org/abs/2612.08644v1)|null|
-|**2026-12-04 08:23:56**|**Cost-Gated Semantic Query Plan Arbitration and Calibrated Dynamic Decision Models for Property-Graph Databases**|Madhulatha Mandarapu et.al.|[2612.07061v1](http://arxiv.org/abs/2612.07061v1)|null|
+|**2026-12-04 08:23:56**|**Cost-Gated Semantic Query Plan Arbitration and Data-Model-Invariant Five-Mode MCP Decision Dispatch Across Relational, Columnar, and Graph Databases**|Madhulatha Mandarapu et.al.|[2612.07061v2](http://arxiv.org/abs/2612.07061v2)|null|
 |**2026-12-04 04:46:32**|**Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL**|Qin Wang et.al.|[2612.06867v1](http://arxiv.org/abs/2612.06867v1)|null|
 |**2026-12-03 17:56:48**|**From Qubit Readout to DRBG Seed: A Per-Backend, Held-Out Entropy Account of a Cloud Quantum Randomness Service on Superconducting Hardware**|Hussain Billah et.al.|[2612.06168v1](http://arxiv.org/abs/2612.06168v1)|null|
 |**2026-12-03 08:46:19**|**SemMV: Materialized Views for Semantic Query Processing over Evolving Data**|Wanting Li et.al.|[2612.05260v1](http://arxiv.org/abs/2612.05260v1)|null|
