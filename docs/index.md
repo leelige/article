@@ -1,11 +1,13 @@
 # arxiv-daily
- 自动更新 @ 2026-12-22 01:21:08 Asia/Shanghai
+ 自动更新 @ 2026-12-22 23:21:54 Asia/Shanghai
 
 ## Cost Model
 
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-19 05:36:15**|**Organizational AGI: From Autonomous Agents to Self-Evolving Organizations**|Cheng Yang et.al.|[2612.31967v1](http://arxiv.org/abs/2612.31967v1)|null|
+|**2026-12-18 14:26:06**|**Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs**|Denys Tsomenko et.al.|[2612.31443v1](http://arxiv.org/abs/2612.31443v1)|null|
 |**2026-12-17 10:48:15**|**AI-Powered Text-to-SQL System for Large Databases**|Mukesh Kumar Singh et.al.|[2612.28376v1](http://arxiv.org/abs/2612.28376v1)|null|
 |**2026-12-17 08:23:20**|**Exchange couplings of honeycomb Kitaev candidates from first principles: the role of the bridge angle**|Nicolas Tancogne-Dejean et.al.|[2612.28161v1](http://arxiv.org/abs/2612.28161v1)|null|
 |**2026-12-17 00:13:26**|**Reducing Communication and Comparisons in Block Nested-Loop Join**|Arian Dehnavizadeh Zardoshti et.al.|[2612.27673v1](http://arxiv.org/abs/2612.27673v1)|null|
@@ -34,21 +36,19 @@
 |**2026-11-30 16:45:14**|**RelicBOM:Recovering SBOM Components from ELF Binaries Under Incomplete Reference Coverage**|Hanbo Yu et.al.|[2611.41599v1](http://arxiv.org/abs/2611.41599v1)|null|
 |**2026-11-30 07:07:40**|**When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift**|Dawei Ren et.al.|[2611.40585v1](http://arxiv.org/abs/2611.40585v1)|null|
 |**2026-11-28 13:52:26**|**Accelerated Discovery of Ultralow-Thermal-Conductivity Crystals via Structure-to-Property Prediction and Machine-Learning Interatomic Potentials**|Xiao-Qi Han et.al.|[2611.38832v1](http://arxiv.org/abs/2611.38832v1)|null|
-|**2026-11-27 21:32:44**|**Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL**|Sharath Chandra Kampili et.al.|[2611.38297v2](http://arxiv.org/abs/2611.38297v2)|null|
-|**2026-11-27 12:39:11**|**Value-grounded schema-graph reasoning for auditable Text-to-SQL in electronic medical records**|Weikuan Qiu et.al.|[2611.37363v1](http://arxiv.org/abs/2611.37363v1)|null|
 
 ## Knob Tuning
 
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-21 00:35:22**|**All-microwave reset of fixed-frequency transmon qubits by resolved cavity-sideband cooling**|Jingjing Hu et.al.|[2612.33779v1](http://arxiv.org/abs/2612.33779v1)|null|
 |**2026-12-16 06:26:13**|**La$_{5}$Ni$_{4}$O$_{10}$: a four-layer stack of infinite-layer nickelates**|Yang Shen et.al.|[2612.25984v1](http://arxiv.org/abs/2612.25984v1)|null|
 |**2026-12-15 11:04:01**|**Qubit Spin Chains with Synaptic Depression: Dynamical Control of State Transfer**|Xavier Laurent et.al.|[2612.24233v1](http://arxiv.org/abs/2612.24233v1)|null|
 |**2026-12-15 07:17:51**|**Let the Signal Set the Pace: Workload-Agnostic Adaptive Sampling**|Matteo Franzil et.al.|[2612.23904v1](http://arxiv.org/abs/2612.23904v1)|null|
 |**2026-12-14 19:00:05**|**Hund's coupling in SU(N)$\times$SU(M) Hubbard models at Van Hove filling: parquet and truncated-unity renormalization group**|Hannes Braun et.al.|[2612.23148v1](http://arxiv.org/abs/2612.23148v1)|null|
 |**2026-12-10 12:46:48**|**SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time**|Junsheng Ding et.al.|[2612.16675v1](http://arxiv.org/abs/2612.16675v1)|null|
 |**2026-12-08 12:23:38**|**Does Curvature Make a Hyperbolic GAN Generator Robust to Noise?**|Lukáš Jochymek et.al.|[2612.13061v1](http://arxiv.org/abs/2612.13061v1)|null|
-|**2026-12-06 11:20:15**|**When There Is No Task: No-Task States and Their Relation to the Assistant Axis**|Changshen Han et.al.|[2612.09633v3](http://arxiv.org/abs/2612.09633v3)|null|
 |**2026-12-05 08:48:59**|**Interlayer Coupling as a Tuning Knob for Quadrupole Topology and Nodal Transitions in Stacked Benalcazar-Bernevig-Hughes Lattices**|Jiaqin Geng et.al.|[2612.08701v1](http://arxiv.org/abs/2612.08701v1)|null|
 |**2026-12-04 13:20:19**|**All-electrical quantum control of a silicon MOS qubit array via intrinsic spin-orbit coupling**|Noah D. Johnson et.al.|[2612.07449v1](http://arxiv.org/abs/2612.07449v1)|null|
 |**2026-12-01 19:12:52**|**fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding**|Daniel Gilo et.al.|[2612.02632v1](http://arxiv.org/abs/2612.02632v1)|null|
@@ -78,6 +78,8 @@
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-21 09:10:49**|**REPLICA: Synthetic Spectra for Data-Efficient De Novo Peptide Sequencing**|Zhi Song et.al.|[2612.34350v1](http://arxiv.org/abs/2612.34350v1)|null|
+|**2026-12-19 13:03:42**|**ChipSeer: Bringing Visual Intelligence to Chip Physical Design**|Shuo Ren et.al.|[2612.32115v1](http://arxiv.org/abs/2612.32115v1)|null|
 |**2026-12-17 11:56:58**|**High-throughput Density Functional Theory screening of transparent ferromagnets**|Mauro Fava et.al.|[2612.28458v1](http://arxiv.org/abs/2612.28458v1)|null|
 |**2026-12-17 10:48:15**|**AI-Powered Text-to-SQL System for Large Databases**|Mukesh Kumar Singh et.al.|[2612.28376v1](http://arxiv.org/abs/2612.28376v1)|null|
 |**2026-12-16 03:11:52**|**Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators**|Mouad Bakhkhakh et.al.|[2612.25808v1](http://arxiv.org/abs/2612.25808v1)|null|
@@ -106,5 +108,3 @@
 |**2026-11-24 14:47:52**|**Joint CTC/Attention Decoding and Repertoire Priors for Staff-Level Recognition of Medieval Plainchant**|Robert Klugseder et.al.|[2611.38029v1](http://arxiv.org/abs/2611.38029v1)|null|
 |**2026-11-24 03:07:21**|**No Fixed Configuration Is Best: Context- and Cost-Aware Tuning of LLM Pipelines, with an Application to Schema Matching and Mapping**|Gokhan Kirlik et.al.|[2611.31864v1](http://arxiv.org/abs/2611.31864v1)|null|
 |**2026-11-23 09:52:02**|**Trustworthy Speech-Based Autism Screening under Class Imbalance with Uncertainty-Aware HuBERT Ensembles**|Nihel Loubna Ghennani et.al.|[2611.30390v1](http://arxiv.org/abs/2611.30390v1)|null|
-|**2026-11-19 19:20:36**|**TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator**|Moritz Pötzsch et.al.|[2611.26722v1](http://arxiv.org/abs/2611.26722v1)|[link](https://github.com/tum-ai/toumaii-gen)|
-|**2026-11-18 12:26:30**|**RespCCT and FreqCCT: Compact, Explainable and Cost-Aware Convolutional Transformers for Multi-Class Respiratory Disease Classification**|Auntor Chakma et.al.|[2611.24323v3](http://arxiv.org/abs/2611.24323v3)|null|

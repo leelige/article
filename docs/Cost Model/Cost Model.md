@@ -2,6 +2,8 @@
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-19 05:36:15**|**Organizational AGI: From Autonomous Agents to Self-Evolving Organizations**|Cheng Yang et.al.|[2612.31967v1](http://arxiv.org/abs/2612.31967v1)|null|
+|**2026-12-18 14:26:06**|**Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs**|Denys Tsomenko et.al.|[2612.31443v1](http://arxiv.org/abs/2612.31443v1)|null|
 |**2026-12-17 10:48:15**|**AI-Powered Text-to-SQL System for Large Databases**|Mukesh Kumar Singh et.al.|[2612.28376v1](http://arxiv.org/abs/2612.28376v1)|null|
 |**2026-12-17 08:23:20**|**Exchange couplings of honeycomb Kitaev candidates from first principles: the role of the bridge angle**|Nicolas Tancogne-Dejean et.al.|[2612.28161v1](http://arxiv.org/abs/2612.28161v1)|null|
 |**2026-12-17 00:13:26**|**Reducing Communication and Comparisons in Block Nested-Loop Join**|Arian Dehnavizadeh Zardoshti et.al.|[2612.27673v1](http://arxiv.org/abs/2612.27673v1)|null|
@@ -30,5 +32,3 @@
 |**2026-11-30 16:45:14**|**RelicBOM:Recovering SBOM Components from ELF Binaries Under Incomplete Reference Coverage**|Hanbo Yu et.al.|[2611.41599v1](http://arxiv.org/abs/2611.41599v1)|null|
 |**2026-11-30 07:07:40**|**When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift**|Dawei Ren et.al.|[2611.40585v1](http://arxiv.org/abs/2611.40585v1)|null|
 |**2026-11-28 13:52:26**|**Accelerated Discovery of Ultralow-Thermal-Conductivity Crystals via Structure-to-Property Prediction and Machine-Learning Interatomic Potentials**|Xiao-Qi Han et.al.|[2611.38832v1](http://arxiv.org/abs/2611.38832v1)|null|
-|**2026-11-27 21:32:44**|**Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL**|Sharath Chandra Kampili et.al.|[2611.38297v2](http://arxiv.org/abs/2611.38297v2)|null|
-|**2026-11-27 12:39:11**|**Value-grounded schema-graph reasoning for auditable Text-to-SQL in electronic medical records**|Weikuan Qiu et.al.|[2611.37363v1](http://arxiv.org/abs/2611.37363v1)|null|

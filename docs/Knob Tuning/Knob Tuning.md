@@ -2,13 +2,13 @@
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-21 00:35:22**|**All-microwave reset of fixed-frequency transmon qubits by resolved cavity-sideband cooling**|Jingjing Hu et.al.|[2612.33779v1](http://arxiv.org/abs/2612.33779v1)|null|
 |**2026-12-16 06:26:13**|**La$_{5}$Ni$_{4}$O$_{10}$: a four-layer stack of infinite-layer nickelates**|Yang Shen et.al.|[2612.25984v1](http://arxiv.org/abs/2612.25984v1)|null|
 |**2026-12-15 11:04:01**|**Qubit Spin Chains with Synaptic Depression: Dynamical Control of State Transfer**|Xavier Laurent et.al.|[2612.24233v1](http://arxiv.org/abs/2612.24233v1)|null|
 |**2026-12-15 07:17:51**|**Let the Signal Set the Pace: Workload-Agnostic Adaptive Sampling**|Matteo Franzil et.al.|[2612.23904v1](http://arxiv.org/abs/2612.23904v1)|null|
 |**2026-12-14 19:00:05**|**Hund's coupling in SU(N)$\times$SU(M) Hubbard models at Van Hove filling: parquet and truncated-unity renormalization group**|Hannes Braun et.al.|[2612.23148v1](http://arxiv.org/abs/2612.23148v1)|null|
 |**2026-12-10 12:46:48**|**SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time**|Junsheng Ding et.al.|[2612.16675v1](http://arxiv.org/abs/2612.16675v1)|null|
 |**2026-12-08 12:23:38**|**Does Curvature Make a Hyperbolic GAN Generator Robust to Noise?**|Lukáš Jochymek et.al.|[2612.13061v1](http://arxiv.org/abs/2612.13061v1)|null|
-|**2026-12-06 11:20:15**|**When There Is No Task: No-Task States and Their Relation to the Assistant Axis**|Changshen Han et.al.|[2612.09633v3](http://arxiv.org/abs/2612.09633v3)|null|
 |**2026-12-05 08:48:59**|**Interlayer Coupling as a Tuning Knob for Quadrupole Topology and Nodal Transitions in Stacked Benalcazar-Bernevig-Hughes Lattices**|Jiaqin Geng et.al.|[2612.08701v1](http://arxiv.org/abs/2612.08701v1)|null|
 |**2026-12-04 13:20:19**|**All-electrical quantum control of a silicon MOS qubit array via intrinsic spin-orbit coupling**|Noah D. Johnson et.al.|[2612.07449v1](http://arxiv.org/abs/2612.07449v1)|null|
 |**2026-12-01 19:12:52**|**fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding**|Daniel Gilo et.al.|[2612.02632v1](http://arxiv.org/abs/2612.02632v1)|null|
