@@ -2,7 +2,7 @@
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
-|**2026-12-21 00:35:22**|**All-microwave reset of fixed-frequency transmon qubits by resolved cavity-sideband cooling**|Jingjing Hu et.al.|[2612.33779v1](http://arxiv.org/abs/2612.33779v1)|null|
+|**2026-12-21 19:00:01**|**Few-photon scattering with time-modulated emitters in structured waveguides**|Joan Agustí et.al.|[2612.35606v1](http://arxiv.org/abs/2612.35606v1)|null|
 |**2026-12-16 06:26:13**|**La$_{5}$Ni$_{4}$O$_{10}$: a four-layer stack of infinite-layer nickelates**|Yang Shen et.al.|[2612.25984v1](http://arxiv.org/abs/2612.25984v1)|null|
 |**2026-12-15 11:04:01**|**Qubit Spin Chains with Synaptic Depression: Dynamical Control of State Transfer**|Xavier Laurent et.al.|[2612.24233v1](http://arxiv.org/abs/2612.24233v1)|null|
 |**2026-12-15 07:17:51**|**Let the Signal Set the Pace: Workload-Agnostic Adaptive Sampling**|Matteo Franzil et.al.|[2612.23904v1](http://arxiv.org/abs/2612.23904v1)|null|

@@ -1,5 +1,5 @@
 # arxiv-daily
- 自动更新 @ 2026-12-22 23:21:54 Asia/Shanghai
+ 自动更新 @ 2026-12-23 23:17:54 Asia/Shanghai
 
 ## Cost Model
 
@@ -42,7 +42,7 @@
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
-|**2026-12-21 00:35:22**|**All-microwave reset of fixed-frequency transmon qubits by resolved cavity-sideband cooling**|Jingjing Hu et.al.|[2612.33779v1](http://arxiv.org/abs/2612.33779v1)|null|
+|**2026-12-21 19:00:01**|**Few-photon scattering with time-modulated emitters in structured waveguides**|Joan Agustí et.al.|[2612.35606v1](http://arxiv.org/abs/2612.35606v1)|null|
 |**2026-12-16 06:26:13**|**La$_{5}$Ni$_{4}$O$_{10}$: a four-layer stack of infinite-layer nickelates**|Yang Shen et.al.|[2612.25984v1](http://arxiv.org/abs/2612.25984v1)|null|
 |**2026-12-15 11:04:01**|**Qubit Spin Chains with Synaptic Depression: Dynamical Control of State Transfer**|Xavier Laurent et.al.|[2612.24233v1](http://arxiv.org/abs/2612.24233v1)|null|
 |**2026-12-15 07:17:51**|**Let the Signal Set the Pace: Workload-Agnostic Adaptive Sampling**|Matteo Franzil et.al.|[2612.23904v1](http://arxiv.org/abs/2612.23904v1)|null|
@@ -78,6 +78,8 @@
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-22 07:42:00**|**BridgeSQL: Bridging the Synthesis-Execution Gap in Text-to-SQL with Execution-Grounded Data Curation**|Yin Zhu et.al.|[2612.36467v1](http://arxiv.org/abs/2612.36467v1)|null|
+|**2026-12-22 03:43:50**|**FlowReasoning: Motion-to-Language Framework for Micro-Expression Recognition with LLMs**|Minghui Zhang et.al.|[2612.36221v1](http://arxiv.org/abs/2612.36221v1)|null|
 |**2026-12-21 09:10:49**|**REPLICA: Synthetic Spectra for Data-Efficient De Novo Peptide Sequencing**|Zhi Song et.al.|[2612.34350v1](http://arxiv.org/abs/2612.34350v1)|null|
 |**2026-12-19 13:03:42**|**ChipSeer: Bringing Visual Intelligence to Chip Physical Design**|Shuo Ren et.al.|[2612.32115v1](http://arxiv.org/abs/2612.32115v1)|null|
 |**2026-12-17 11:56:58**|**High-throughput Density Functional Theory screening of transparent ferromagnets**|Mauro Fava et.al.|[2612.28458v1](http://arxiv.org/abs/2612.28458v1)|null|
@@ -106,5 +108,3 @@
 |**2026-11-25 10:49:41**|**Foundation interatomic potentials capture structural disorder in metallic glasses**|Dario Massa et.al.|[2611.34156v1](http://arxiv.org/abs/2611.34156v1)|null|
 |**2026-11-24 21:48:47**|**Electron--phonon interactions in a pseudo--atomic orbital basis: superconductivity, transport, spectroscopy and thermal emission from one interpolated vertex**|Marco Buongiorno Nardelli et.al.|[2611.33473v1](http://arxiv.org/abs/2611.33473v1)|null|
 |**2026-11-24 14:47:52**|**Joint CTC/Attention Decoding and Repertoire Priors for Staff-Level Recognition of Medieval Plainchant**|Robert Klugseder et.al.|[2611.38029v1](http://arxiv.org/abs/2611.38029v1)|null|
-|**2026-11-24 03:07:21**|**No Fixed Configuration Is Best: Context- and Cost-Aware Tuning of LLM Pipelines, with an Application to Schema Matching and Mapping**|Gokhan Kirlik et.al.|[2611.31864v1](http://arxiv.org/abs/2611.31864v1)|null|
-|**2026-11-23 09:52:02**|**Trustworthy Speech-Based Autism Screening under Class Imbalance with Uncertainty-Aware HuBERT Ensembles**|Nihel Loubna Ghennani et.al.|[2611.30390v1](http://arxiv.org/abs/2611.30390v1)|null|
