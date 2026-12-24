@@ -1,11 +1,14 @@
 # arxiv-daily
- 自动更新 @ 2026-12-23 23:17:54 Asia/Shanghai
+ 自动更新 @ 2026-12-24 23:11:14 Asia/Shanghai
 
 ## Cost Model
 
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-23 15:42:03**|**M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition**|Jing He et.al.|[2612.39371v1](http://arxiv.org/abs/2612.39371v1)|[link](https://github.com/zhangminghui2004/M2E)|
+|**2026-12-23 11:18:34**|**The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses**|Alejandro Flores Sepúlveda et.al.|[2612.38860v1](http://arxiv.org/abs/2612.38860v1)|null|
+|**2026-12-22 21:57:34**|**Revisiting special quasirandom structures and small sets of ordered structures**|Gus L. W. Hart et.al.|[2612.37977v1](http://arxiv.org/abs/2612.37977v1)|null|
 |**2026-12-19 05:36:15**|**Organizational AGI: From Autonomous Agents to Self-Evolving Organizations**|Cheng Yang et.al.|[2612.31967v1](http://arxiv.org/abs/2612.31967v1)|null|
 |**2026-12-18 14:26:06**|**Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs**|Denys Tsomenko et.al.|[2612.31443v1](http://arxiv.org/abs/2612.31443v1)|null|
 |**2026-12-17 10:48:15**|**AI-Powered Text-to-SQL System for Large Databases**|Mukesh Kumar Singh et.al.|[2612.28376v1](http://arxiv.org/abs/2612.28376v1)|null|
@@ -33,9 +36,6 @@
 |**2026-12-02 04:36:44**|**Lightweight No-Reference Video Quality Assessment for Consumer Devices With Dual Heterogeneously Pre-Trained CNNs and Trainable-Range Control**|Sungman Hong et.al.|[2612.03138v1](http://arxiv.org/abs/2612.03138v1)|null|
 |**2026-12-02 00:20:11**|**Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays**|Zhengle Wang et.al.|[2612.02918v1](http://arxiv.org/abs/2612.02918v1)|null|
 |**2026-12-01 21:26:32**|**ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors**|Charlie Galvin et.al.|[2612.02795v1](http://arxiv.org/abs/2612.02795v1)|null|
-|**2026-11-30 16:45:14**|**RelicBOM:Recovering SBOM Components from ELF Binaries Under Incomplete Reference Coverage**|Hanbo Yu et.al.|[2611.41599v1](http://arxiv.org/abs/2611.41599v1)|null|
-|**2026-11-30 07:07:40**|**When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift**|Dawei Ren et.al.|[2611.40585v1](http://arxiv.org/abs/2611.40585v1)|null|
-|**2026-11-28 13:52:26**|**Accelerated Discovery of Ultralow-Thermal-Conductivity Crystals via Structure-to-Property Prediction and Machine-Learning Interatomic Potentials**|Xiao-Qi Han et.al.|[2611.38832v1](http://arxiv.org/abs/2611.38832v1)|null|
 
 ## Knob Tuning
 
@@ -78,6 +78,8 @@
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-23 18:20:03**|**Twisted superlattices beyond homobilayers: Classification, energetic and geometric band flattening, and candidate materials**|Henrie L. Küppers et.al.|[2612.39666v1](http://arxiv.org/abs/2612.39666v1)|null|
+|**2026-12-23 09:01:19**|**ERP-JEPA: A Latent World Model for Planning in Enterprise Software**|Ayush Adarsh et.al.|[2612.38630v1](http://arxiv.org/abs/2612.38630v1)|null|
 |**2026-12-22 07:42:00**|**BridgeSQL: Bridging the Synthesis-Execution Gap in Text-to-SQL with Execution-Grounded Data Curation**|Yin Zhu et.al.|[2612.36467v1](http://arxiv.org/abs/2612.36467v1)|null|
 |**2026-12-22 03:43:50**|**FlowReasoning: Motion-to-Language Framework for Micro-Expression Recognition with LLMs**|Minghui Zhang et.al.|[2612.36221v1](http://arxiv.org/abs/2612.36221v1)|null|
 |**2026-12-21 09:10:49**|**REPLICA: Synthetic Spectra for Data-Efficient De Novo Peptide Sequencing**|Zhi Song et.al.|[2612.34350v1](http://arxiv.org/abs/2612.34350v1)|null|
@@ -106,5 +108,3 @@
 |**2026-11-26 05:55:33**|**ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees**|Neil Marchant et.al.|[2611.35595v1](http://arxiv.org/abs/2611.35595v1)|null|
 |**2026-11-25 18:38:09**|**Towards Closing the Performance Gap in Cross-Modal Place Recognition**|Ofer Idan et.al.|[2611.34877v1](http://arxiv.org/abs/2611.34877v1)|[link](https://github.com/oferidan1/CrossPlace)|
 |**2026-11-25 10:49:41**|**Foundation interatomic potentials capture structural disorder in metallic glasses**|Dario Massa et.al.|[2611.34156v1](http://arxiv.org/abs/2611.34156v1)|null|
-|**2026-11-24 21:48:47**|**Electron--phonon interactions in a pseudo--atomic orbital basis: superconductivity, transport, spectroscopy and thermal emission from one interpolated vertex**|Marco Buongiorno Nardelli et.al.|[2611.33473v1](http://arxiv.org/abs/2611.33473v1)|null|
-|**2026-11-24 14:47:52**|**Joint CTC/Attention Decoding and Repertoire Priors for Staff-Level Recognition of Medieval Plainchant**|Robert Klugseder et.al.|[2611.38029v1](http://arxiv.org/abs/2611.38029v1)|null|
