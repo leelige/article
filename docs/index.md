@@ -1,15 +1,15 @@
 # arxiv-daily
- 自动更新 @ 2026-12-24 23:11:14 Asia/Shanghai
+ 自动更新 @ 2026-12-25 23:17:42 Asia/Shanghai
 
 ## Cost Model
 
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-24 16:40:52**|**Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations**|Yomn Alkabakibi et.al.|[2612.41232v1](http://arxiv.org/abs/2612.41232v1)|null|
 |**2026-12-23 15:42:03**|**M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition**|Jing He et.al.|[2612.39371v1](http://arxiv.org/abs/2612.39371v1)|[link](https://github.com/zhangminghui2004/M2E)|
-|**2026-12-23 11:18:34**|**The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses**|Alejandro Flores Sepúlveda et.al.|[2612.38860v1](http://arxiv.org/abs/2612.38860v1)|null|
 |**2026-12-22 21:57:34**|**Revisiting special quasirandom structures and small sets of ordered structures**|Gus L. W. Hart et.al.|[2612.37977v1](http://arxiv.org/abs/2612.37977v1)|null|
-|**2026-12-19 05:36:15**|**Organizational AGI: From Autonomous Agents to Self-Evolving Organizations**|Cheng Yang et.al.|[2612.31967v1](http://arxiv.org/abs/2612.31967v1)|null|
+|**2026-12-19 05:36:15**|**Organizational AGI: From Autonomous Agents to Self-Evolving Organizations**|Cheng Yang et.al.|[2612.31967v2](http://arxiv.org/abs/2612.31967v2)|null|
 |**2026-12-18 14:26:06**|**Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs**|Denys Tsomenko et.al.|[2612.31443v1](http://arxiv.org/abs/2612.31443v1)|null|
 |**2026-12-17 10:48:15**|**AI-Powered Text-to-SQL System for Large Databases**|Mukesh Kumar Singh et.al.|[2612.28376v1](http://arxiv.org/abs/2612.28376v1)|null|
 |**2026-12-17 08:23:20**|**Exchange couplings of honeycomb Kitaev candidates from first principles: the role of the bridge angle**|Nicolas Tancogne-Dejean et.al.|[2612.28161v1](http://arxiv.org/abs/2612.28161v1)|null|
@@ -42,6 +42,8 @@
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-24 03:27:42**|**Laser Spot Geometry Engineering for In-Situ Stoichiometry Tuning in Pulsed Laser Deposition**|Jaewoo Lee et.al.|[2612.40238v1](http://arxiv.org/abs/2612.40238v1)|null|
+|**2026-12-23 20:26:12**|**Strain-tuned topological phase transitions in a magnetic Kane-Mele-Haldane ferromagnet: from quantum spin Hall to a higher-Chern quantum anomalous Hall phase**|Masoud Javan et.al.|[2612.39930v1](http://arxiv.org/abs/2612.39930v1)|null|
 |**2026-12-21 19:00:01**|**Few-photon scattering with time-modulated emitters in structured waveguides**|Joan Agustí et.al.|[2612.35606v1](http://arxiv.org/abs/2612.35606v1)|null|
 |**2026-12-16 06:26:13**|**La$_{5}$Ni$_{4}$O$_{10}$: a four-layer stack of infinite-layer nickelates**|Yang Shen et.al.|[2612.25984v1](http://arxiv.org/abs/2612.25984v1)|null|
 |**2026-12-15 11:04:01**|**Qubit Spin Chains with Synaptic Depression: Dynamical Control of State Transfer**|Xavier Laurent et.al.|[2612.24233v1](http://arxiv.org/abs/2612.24233v1)|null|
@@ -70,14 +72,13 @@
 |**2026-10-11 16:04:50**|**Reversible intrinsic-extrinsic crossover of the anomalous Hall effect in PrAlSi via Al/Si ratio tuning**|Huiyang Yang et.al.|[2610.15726v1](http://arxiv.org/abs/2610.15726v1)|null|
 |**2026-10-07 01:14:40**|**CATune: Structural Constraint-Aware Bayesian Optimization for DBMS Configuration Tuning**|Fangping Lan et.al.|[2610.09276v1](http://arxiv.org/abs/2610.09276v1)|null|
 |**2026-10-05 23:53:31**|**Targeted search shows that random-device testing underestimates worst-case error in a simulated wave-based neural operator**|Samrendra Roy et.al.|[2610.07529v1](http://arxiv.org/abs/2610.07529v1)|null|
-|**2026-09-29 12:43:03**|**Topological Hall Effect Induced by Chiral Spin Textures at the Ferroelectric/Ferromagnetic Interface**|Jingkuan Xiao et.al.|[2609.37406v1](http://arxiv.org/abs/2609.37406v1)|null|
-|**2026-09-29 02:41:29**|**Multicomponent anyons in one-dimensional optical lattices**|Sagarika Basak et.al.|[2609.36554v2](http://arxiv.org/abs/2609.36554v2)|null|
 
 ## Database Tuning
 
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-24 18:42:00**|**Discriminative Flow Matching: A Teacher-Guided Feature Regularize**|Om Govind Jha et.al.|[2612.41405v1](http://arxiv.org/abs/2612.41405v1)|null|
 |**2026-12-23 18:20:03**|**Twisted superlattices beyond homobilayers: Classification, energetic and geometric band flattening, and candidate materials**|Henrie L. Küppers et.al.|[2612.39666v1](http://arxiv.org/abs/2612.39666v1)|null|
 |**2026-12-23 09:01:19**|**ERP-JEPA: A Latent World Model for Planning in Enterprise Software**|Ayush Adarsh et.al.|[2612.38630v1](http://arxiv.org/abs/2612.38630v1)|null|
 |**2026-12-22 07:42:00**|**BridgeSQL: Bridging the Synthesis-Execution Gap in Text-to-SQL with Execution-Grounded Data Curation**|Yin Zhu et.al.|[2612.36467v1](http://arxiv.org/abs/2612.36467v1)|null|
@@ -107,4 +108,3 @@
 |**2026-11-27 08:16:01**|**CLEAR: A Causal, Lightweight, and Explainable Artifact Removal Framework for Wearable ECG Monitoring**|Bowen Li et.al.|[2611.37055v2](http://arxiv.org/abs/2611.37055v2)|null|
 |**2026-11-26 05:55:33**|**ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees**|Neil Marchant et.al.|[2611.35595v1](http://arxiv.org/abs/2611.35595v1)|null|
 |**2026-11-25 18:38:09**|**Towards Closing the Performance Gap in Cross-Modal Place Recognition**|Ofer Idan et.al.|[2611.34877v1](http://arxiv.org/abs/2611.34877v1)|[link](https://github.com/oferidan1/CrossPlace)|
-|**2026-11-25 10:49:41**|**Foundation interatomic potentials capture structural disorder in metallic glasses**|Dario Massa et.al.|[2611.34156v1](http://arxiv.org/abs/2611.34156v1)|null|

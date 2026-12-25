@@ -2,10 +2,10 @@
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-24 16:40:52**|**Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations**|Yomn Alkabakibi et.al.|[2612.41232v1](http://arxiv.org/abs/2612.41232v1)|null|
 |**2026-12-23 15:42:03**|**M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition**|Jing He et.al.|[2612.39371v1](http://arxiv.org/abs/2612.39371v1)|[link](https://github.com/zhangminghui2004/M2E)|
-|**2026-12-23 11:18:34**|**The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses**|Alejandro Flores Sepúlveda et.al.|[2612.38860v1](http://arxiv.org/abs/2612.38860v1)|null|
 |**2026-12-22 21:57:34**|**Revisiting special quasirandom structures and small sets of ordered structures**|Gus L. W. Hart et.al.|[2612.37977v1](http://arxiv.org/abs/2612.37977v1)|null|
-|**2026-12-19 05:36:15**|**Organizational AGI: From Autonomous Agents to Self-Evolving Organizations**|Cheng Yang et.al.|[2612.31967v1](http://arxiv.org/abs/2612.31967v1)|null|
+|**2026-12-19 05:36:15**|**Organizational AGI: From Autonomous Agents to Self-Evolving Organizations**|Cheng Yang et.al.|[2612.31967v2](http://arxiv.org/abs/2612.31967v2)|null|
 |**2026-12-18 14:26:06**|**Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs**|Denys Tsomenko et.al.|[2612.31443v1](http://arxiv.org/abs/2612.31443v1)|null|
 |**2026-12-17 10:48:15**|**AI-Powered Text-to-SQL System for Large Databases**|Mukesh Kumar Singh et.al.|[2612.28376v1](http://arxiv.org/abs/2612.28376v1)|null|
 |**2026-12-17 08:23:20**|**Exchange couplings of honeycomb Kitaev candidates from first principles: the role of the bridge angle**|Nicolas Tancogne-Dejean et.al.|[2612.28161v1](http://arxiv.org/abs/2612.28161v1)|null|
