@@ -2,6 +2,7 @@
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-27 10:09:21**|**FloodGate: Request Reordering and Throttled Admission for Offline LLM Batch Inference**|Huibing Dong et.al.|[2612.43420v1](http://arxiv.org/abs/2612.43420v1)|null|
 |**2026-12-24 03:27:42**|**Laser Spot Geometry Engineering for In-Situ Stoichiometry Tuning in Pulsed Laser Deposition**|Jaewoo Lee et.al.|[2612.40238v1](http://arxiv.org/abs/2612.40238v1)|null|
 |**2026-12-23 20:26:12**|**Strain-tuned topological phase transitions in a magnetic Kane-Mele-Haldane ferromagnet: from quantum spin Hall to a higher-Chern quantum anomalous Hall phase**|Masoud Javan et.al.|[2612.39930v1](http://arxiv.org/abs/2612.39930v1)|null|
 |**2026-12-21 19:00:01**|**Few-photon scattering with time-modulated emitters in structured waveguides**|Joan Agustí et.al.|[2612.35606v1](http://arxiv.org/abs/2612.35606v1)|null|
@@ -17,6 +18,7 @@
 |**2026-12-01 09:02:38**|**Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning**|Xinyue Yang et.al.|[2612.01313v2](http://arxiv.org/abs/2612.01313v2)|null|
 |**2026-11-27 20:49:18**|**Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting**|Jiajun Fan et.al.|[2611.38273v1](http://arxiv.org/abs/2611.38273v1)|null|
 |**2026-11-23 12:27:10**|**Timestep Selection in Diffusion-Based OTFS Channel Estimation**|Yi Luo et.al.|[2611.30586v1](http://arxiv.org/abs/2611.30586v1)|null|
+|**2026-11-22 05:17:54**|**Tacinf: A Unified Tactile Infrastructure for Robot Manipulation**|Qiwei Wu et.al.|[2611.29240v2](http://arxiv.org/abs/2611.29240v2)|null|
 |**2026-11-15 06:42:48**|**Grounding Language Models in Speech Does Not Fix "AI Flavor": Calibrated LLM Judges, Goodhart Traps, and a Preference-Tuning Fix**|Dongwu Qian et.al.|[2611.19840v2](http://arxiv.org/abs/2611.19840v2)|null|
 |**2026-11-08 09:19:09**|**Engineering ferroelectric nanocapacitors through interfacial phonon bias**|Iñigo Robredo-Magro et.al.|[2611.11256v1](http://arxiv.org/abs/2611.11256v1)|null|
 |**2026-11-04 05:48:15**|**How Far Can You Steer? Behavior-Capability Frontiers in Contrastive Activation Addition**|Deepanshu Raj et.al.|[2611.06001v1](http://arxiv.org/abs/2611.06001v1)|null|
@@ -30,5 +32,3 @@
 |**2026-10-13 00:49:11**|**ATTUNE: Agentic Throughput Tuning for LLM Training**|Leo Fan et.al.|[2610.17528v3](http://arxiv.org/abs/2610.17528v3)|null|
 |**2026-10-12 09:38:05**|**Molecule-intercalated van der Waals Josephson junctions uncover complex multiband superconductivity**|Daniel Margineda et.al.|[2610.16483v1](http://arxiv.org/abs/2610.16483v1)|null|
 |**2026-10-11 16:04:50**|**Reversible intrinsic-extrinsic crossover of the anomalous Hall effect in PrAlSi via Al/Si ratio tuning**|Huiyang Yang et.al.|[2610.15726v1](http://arxiv.org/abs/2610.15726v1)|null|
-|**2026-10-07 01:14:40**|**CATune: Structural Constraint-Aware Bayesian Optimization for DBMS Configuration Tuning**|Fangping Lan et.al.|[2610.09276v1](http://arxiv.org/abs/2610.09276v1)|null|
-|**2026-10-05 23:53:31**|**Targeted search shows that random-device testing underestimates worst-case error in a simulated wave-based neural operator**|Samrendra Roy et.al.|[2610.07529v1](http://arxiv.org/abs/2610.07529v1)|null|

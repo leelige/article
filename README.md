@@ -1,11 +1,13 @@
 # arxiv-daily
- 自动更新 @ 2026-12-29 02:15:44 Asia/Shanghai
+ 自动更新 @ 2026-12-30 00:02:24 Asia/Shanghai
 
 ## Cost Model
 
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-26 15:02:09**|**CrossRead: Verifying Both Sides of an Update in Private Set Intersection**|Zhiyi Li et.al.|[2612.42861v1](http://arxiv.org/abs/2612.42861v1)|null|
+|**2026-12-26 03:47:30**|**ScalePattern: Scalable Rule-Labeled Test Pattern Synthesis from Natural-Language Design Rules**|Zixiao Wang et.al.|[2612.42514v1](http://arxiv.org/abs/2612.42514v1)|null|
 |**2026-12-24 16:40:52**|**Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations**|Yomn Alkabakibi et.al.|[2612.41232v1](http://arxiv.org/abs/2612.41232v1)|null|
 |**2026-12-23 15:42:03**|**M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition**|Jing He et.al.|[2612.39371v1](http://arxiv.org/abs/2612.39371v1)|[link](https://github.com/zhangminghui2004/M2E)|
 |**2026-12-22 21:57:34**|**Revisiting special quasirandom structures and small sets of ordered structures**|Gus L. W. Hart et.al.|[2612.37977v1](http://arxiv.org/abs/2612.37977v1)|null|
@@ -29,19 +31,18 @@
 |**2026-12-05 07:22:30**|**Optimizing Quantum Measurement Shots**|Tong Li et.al.|[2612.08644v1](http://arxiv.org/abs/2612.08644v1)|null|
 |**2026-12-04 08:23:56**|**Cost-Gated Semantic Query Plan Arbitration and Data-Model-Invariant Five-Mode MCP Decision Dispatch Across Relational, Columnar, and Graph Databases**|Madhulatha Mandarapu et.al.|[2612.07061v2](http://arxiv.org/abs/2612.07061v2)|null|
 |**2026-12-04 04:46:32**|**Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL**|Qin Wang et.al.|[2612.06867v1](http://arxiv.org/abs/2612.06867v1)|null|
+|**2026-12-03 20:24:14**|**Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding**|Rana Saad et.al.|[2612.06503v2](http://arxiv.org/abs/2612.06503v2)|null|
 |**2026-12-03 17:56:48**|**From Qubit Readout to DRBG Seed: A Per-Backend, Held-Out Entropy Account of a Cloud Quantum Randomness Service on Superconducting Hardware**|Hussain Billah et.al.|[2612.06168v1](http://arxiv.org/abs/2612.06168v1)|null|
 |**2026-12-03 08:46:19**|**SemMV: Materialized Views for Semantic Query Processing over Evolving Data**|Wanting Li et.al.|[2612.05260v1](http://arxiv.org/abs/2612.05260v1)|null|
 |**2026-12-02 21:33:20**|**Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization**|Sharath Chandra Kampili et.al.|[2612.04651v1](http://arxiv.org/abs/2612.04651v1)|null|
 |**2026-12-02 19:18:20**|**ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models**|Hassan Kandil et.al.|[2612.04539v1](http://arxiv.org/abs/2612.04539v1)|null|
-|**2026-12-02 04:36:44**|**Lightweight No-Reference Video Quality Assessment for Consumer Devices With Dual Heterogeneously Pre-Trained CNNs and Trainable-Range Control**|Sungman Hong et.al.|[2612.03138v1](http://arxiv.org/abs/2612.03138v1)|null|
-|**2026-12-02 00:20:11**|**Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays**|Zhengle Wang et.al.|[2612.02918v1](http://arxiv.org/abs/2612.02918v1)|null|
-|**2026-12-01 21:26:32**|**ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors**|Charlie Galvin et.al.|[2612.02795v1](http://arxiv.org/abs/2612.02795v1)|null|
 
 ## Knob Tuning
 
 ### Knob Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-27 10:09:21**|**FloodGate: Request Reordering and Throttled Admission for Offline LLM Batch Inference**|Huibing Dong et.al.|[2612.43420v1](http://arxiv.org/abs/2612.43420v1)|null|
 |**2026-12-24 03:27:42**|**Laser Spot Geometry Engineering for In-Situ Stoichiometry Tuning in Pulsed Laser Deposition**|Jaewoo Lee et.al.|[2612.40238v1](http://arxiv.org/abs/2612.40238v1)|null|
 |**2026-12-23 20:26:12**|**Strain-tuned topological phase transitions in a magnetic Kane-Mele-Haldane ferromagnet: from quantum spin Hall to a higher-Chern quantum anomalous Hall phase**|Masoud Javan et.al.|[2612.39930v1](http://arxiv.org/abs/2612.39930v1)|null|
 |**2026-12-21 19:00:01**|**Few-photon scattering with time-modulated emitters in structured waveguides**|Joan Agustí et.al.|[2612.35606v1](http://arxiv.org/abs/2612.35606v1)|null|
@@ -57,6 +58,7 @@
 |**2026-12-01 09:02:38**|**Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning**|Xinyue Yang et.al.|[2612.01313v2](http://arxiv.org/abs/2612.01313v2)|null|
 |**2026-11-27 20:49:18**|**Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting**|Jiajun Fan et.al.|[2611.38273v1](http://arxiv.org/abs/2611.38273v1)|null|
 |**2026-11-23 12:27:10**|**Timestep Selection in Diffusion-Based OTFS Channel Estimation**|Yi Luo et.al.|[2611.30586v1](http://arxiv.org/abs/2611.30586v1)|null|
+|**2026-11-22 05:17:54**|**Tacinf: A Unified Tactile Infrastructure for Robot Manipulation**|Qiwei Wu et.al.|[2611.29240v2](http://arxiv.org/abs/2611.29240v2)|null|
 |**2026-11-15 06:42:48**|**Grounding Language Models in Speech Does Not Fix "AI Flavor": Calibrated LLM Judges, Goodhart Traps, and a Preference-Tuning Fix**|Dongwu Qian et.al.|[2611.19840v2](http://arxiv.org/abs/2611.19840v2)|null|
 |**2026-11-08 09:19:09**|**Engineering ferroelectric nanocapacitors through interfacial phonon bias**|Iñigo Robredo-Magro et.al.|[2611.11256v1](http://arxiv.org/abs/2611.11256v1)|null|
 |**2026-11-04 05:48:15**|**How Far Can You Steer? Behavior-Capability Frontiers in Contrastive Activation Addition**|Deepanshu Raj et.al.|[2611.06001v1](http://arxiv.org/abs/2611.06001v1)|null|
@@ -70,15 +72,17 @@
 |**2026-10-13 00:49:11**|**ATTUNE: Agentic Throughput Tuning for LLM Training**|Leo Fan et.al.|[2610.17528v3](http://arxiv.org/abs/2610.17528v3)|null|
 |**2026-10-12 09:38:05**|**Molecule-intercalated van der Waals Josephson junctions uncover complex multiband superconductivity**|Daniel Margineda et.al.|[2610.16483v1](http://arxiv.org/abs/2610.16483v1)|null|
 |**2026-10-11 16:04:50**|**Reversible intrinsic-extrinsic crossover of the anomalous Hall effect in PrAlSi via Al/Si ratio tuning**|Huiyang Yang et.al.|[2610.15726v1](http://arxiv.org/abs/2610.15726v1)|null|
-|**2026-10-07 01:14:40**|**CATune: Structural Constraint-Aware Bayesian Optimization for DBMS Configuration Tuning**|Fangping Lan et.al.|[2610.09276v1](http://arxiv.org/abs/2610.09276v1)|null|
-|**2026-10-05 23:53:31**|**Targeted search shows that random-device testing underestimates worst-case error in a simulated wave-based neural operator**|Samrendra Roy et.al.|[2610.07529v1](http://arxiv.org/abs/2610.07529v1)|null|
 
 ## Database Tuning
 
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
-|**2026-12-24 18:42:00**|**Discriminative Flow Matching: A Teacher-Guided Feature Regularize**|Om Govind Jha et.al.|[2612.41405v1](http://arxiv.org/abs/2612.41405v1)|null|
+|**2026-12-28 06:57:23**|**Effects of Positional Descriptors on Data-Driven Time-Series Prediction of Strut Axial Force during Staged Excavation**|Jihoon Kim et.al.|[2612.44358v1](http://arxiv.org/abs/2612.44358v1)|null|
+|**2026-12-27 04:36:04**|**Crystal Topology as a Prior for Generative Materials Design**|Rundong Yao et.al.|[2612.43229v1](http://arxiv.org/abs/2612.43229v1)|null|
+|**2026-12-27 01:39:46**|**General-purpose tabular foundation models outperform domain specific-models for critical heat flux prediction across fluids and geometries**|Doyeong Lim et.al.|[2612.43112v1](http://arxiv.org/abs/2612.43112v1)|null|
+|**2026-12-26 19:15:36**|**Fusing DG-FEM Array Programs into Mega-kernels: An Automatic Code Generation Approach**|Kaushik Kulkarni et.al.|[2612.42996v1](http://arxiv.org/abs/2612.42996v1)|null|
+|**2026-12-24 18:42:00**|**Discriminative Flow Matching: A Teacher-Guided Feature Regularizer**|Om Govind Jha et.al.|[2612.41405v2](http://arxiv.org/abs/2612.41405v2)|null|
 |**2026-12-23 18:20:03**|**Twisted superlattices beyond homobilayers: Classification, energetic and geometric band flattening, and candidate materials**|Henrie L. Küppers et.al.|[2612.39666v1](http://arxiv.org/abs/2612.39666v1)|null|
 |**2026-12-23 09:01:19**|**ERP-JEPA: A Latent World Model for Planning in Enterprise Software**|Ayush Adarsh et.al.|[2612.38630v1](http://arxiv.org/abs/2612.38630v1)|null|
 |**2026-12-22 07:42:00**|**BridgeSQL: Bridging the Synthesis-Execution Gap in Text-to-SQL with Execution-Grounded Data Curation**|Yin Zhu et.al.|[2612.36467v1](http://arxiv.org/abs/2612.36467v1)|null|
@@ -104,7 +108,3 @@
 |**2026-11-30 19:27:49**|**Beyond Standalone Indexes: A Pairing Paradigm for Approximate Nearest Neighbor Search**|Ahmed Samin Yeaser Kabir et.al.|[2612.00247v1](http://arxiv.org/abs/2612.00247v1)|null|
 |**2026-11-30 14:39:18**|**Universal Interatomic Potentials Already Know Electron Density**|Xin Chen et.al.|[2611.41300v3](http://arxiv.org/abs/2611.41300v3)|null|
 |**2026-11-30 06:46:25**|**Accelerated Discovery of Semiconductors with Ultralow Lattice Thermal Conductivity Using Domain Knowledge and uMLP**|Yateng Wang et.al.|[2611.40564v1](http://arxiv.org/abs/2611.40564v1)|null|
-|**2026-11-29 01:18:29**|**From Synthetic Databases to Relational Representations: The Role of Curricula, DFS, and Depth in Graph-Based Relational Foundation Models**|Mohammad Sadeq Abolhasani et.al.|[2611.39205v1](http://arxiv.org/abs/2611.39205v1)|null|
-|**2026-11-27 08:16:01**|**CLEAR: A Causal, Lightweight, and Explainable Artifact Removal Framework for Wearable ECG Monitoring**|Bowen Li et.al.|[2611.37055v2](http://arxiv.org/abs/2611.37055v2)|null|
-|**2026-11-26 05:55:33**|**ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees**|Neil Marchant et.al.|[2611.35595v1](http://arxiv.org/abs/2611.35595v1)|null|
-|**2026-11-25 18:38:09**|**Towards Closing the Performance Gap in Cross-Modal Place Recognition**|Ofer Idan et.al.|[2611.34877v1](http://arxiv.org/abs/2611.34877v1)|[link](https://github.com/oferidan1/CrossPlace)|

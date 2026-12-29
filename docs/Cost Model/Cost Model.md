@@ -2,6 +2,8 @@
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-26 15:02:09**|**CrossRead: Verifying Both Sides of an Update in Private Set Intersection**|Zhiyi Li et.al.|[2612.42861v1](http://arxiv.org/abs/2612.42861v1)|null|
+|**2026-12-26 03:47:30**|**ScalePattern: Scalable Rule-Labeled Test Pattern Synthesis from Natural-Language Design Rules**|Zixiao Wang et.al.|[2612.42514v1](http://arxiv.org/abs/2612.42514v1)|null|
 |**2026-12-24 16:40:52**|**Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations**|Yomn Alkabakibi et.al.|[2612.41232v1](http://arxiv.org/abs/2612.41232v1)|null|
 |**2026-12-23 15:42:03**|**M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition**|Jing He et.al.|[2612.39371v1](http://arxiv.org/abs/2612.39371v1)|[link](https://github.com/zhangminghui2004/M2E)|
 |**2026-12-22 21:57:34**|**Revisiting special quasirandom structures and small sets of ordered structures**|Gus L. W. Hart et.al.|[2612.37977v1](http://arxiv.org/abs/2612.37977v1)|null|
@@ -25,10 +27,8 @@
 |**2026-12-05 07:22:30**|**Optimizing Quantum Measurement Shots**|Tong Li et.al.|[2612.08644v1](http://arxiv.org/abs/2612.08644v1)|null|
 |**2026-12-04 08:23:56**|**Cost-Gated Semantic Query Plan Arbitration and Data-Model-Invariant Five-Mode MCP Decision Dispatch Across Relational, Columnar, and Graph Databases**|Madhulatha Mandarapu et.al.|[2612.07061v2](http://arxiv.org/abs/2612.07061v2)|null|
 |**2026-12-04 04:46:32**|**Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL**|Qin Wang et.al.|[2612.06867v1](http://arxiv.org/abs/2612.06867v1)|null|
+|**2026-12-03 20:24:14**|**Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding**|Rana Saad et.al.|[2612.06503v2](http://arxiv.org/abs/2612.06503v2)|null|
 |**2026-12-03 17:56:48**|**From Qubit Readout to DRBG Seed: A Per-Backend, Held-Out Entropy Account of a Cloud Quantum Randomness Service on Superconducting Hardware**|Hussain Billah et.al.|[2612.06168v1](http://arxiv.org/abs/2612.06168v1)|null|
 |**2026-12-03 08:46:19**|**SemMV: Materialized Views for Semantic Query Processing over Evolving Data**|Wanting Li et.al.|[2612.05260v1](http://arxiv.org/abs/2612.05260v1)|null|
 |**2026-12-02 21:33:20**|**Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization**|Sharath Chandra Kampili et.al.|[2612.04651v1](http://arxiv.org/abs/2612.04651v1)|null|
 |**2026-12-02 19:18:20**|**ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models**|Hassan Kandil et.al.|[2612.04539v1](http://arxiv.org/abs/2612.04539v1)|null|
-|**2026-12-02 04:36:44**|**Lightweight No-Reference Video Quality Assessment for Consumer Devices With Dual Heterogeneously Pre-Trained CNNs and Trainable-Range Control**|Sungman Hong et.al.|[2612.03138v1](http://arxiv.org/abs/2612.03138v1)|null|
-|**2026-12-02 00:20:11**|**Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays**|Zhengle Wang et.al.|[2612.02918v1](http://arxiv.org/abs/2612.02918v1)|null|
-|**2026-12-01 21:26:32**|**ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors**|Charlie Galvin et.al.|[2612.02795v1](http://arxiv.org/abs/2612.02795v1)|null|
