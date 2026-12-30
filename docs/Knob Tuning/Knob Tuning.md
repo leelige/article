@@ -4,7 +4,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 |**2026-12-27 10:09:21**|**FloodGate: Request Reordering and Throttled Admission for Offline LLM Batch Inference**|Huibing Dong et.al.|[2612.43420v1](http://arxiv.org/abs/2612.43420v1)|null|
 |**2026-12-24 03:27:42**|**Laser Spot Geometry Engineering for In-Situ Stoichiometry Tuning in Pulsed Laser Deposition**|Jaewoo Lee et.al.|[2612.40238v1](http://arxiv.org/abs/2612.40238v1)|null|
-|**2026-12-23 20:26:12**|**Strain-tuned topological phase transitions in a magnetic Kane-Mele-Haldane ferromagnet: from quantum spin Hall to a higher-Chern quantum anomalous Hall phase**|Masoud Javan et.al.|[2612.39930v1](http://arxiv.org/abs/2612.39930v1)|null|
+|**2026-12-23 20:26:12**|**Strain-tuned topological phase transitions in a magnetic Kane-Mele-Haldane ferromagnet: from quantum spin Hall to a higher-Chern quantum anomalous Hall phase**|Masoud Javan et.al.|[2612.39930v2](http://arxiv.org/abs/2612.39930v2)|null|
 |**2026-12-21 19:00:01**|**Few-photon scattering with time-modulated emitters in structured waveguides**|Joan Agustí et.al.|[2612.35606v1](http://arxiv.org/abs/2612.35606v1)|null|
 |**2026-12-16 06:26:13**|**La$_{5}$Ni$_{4}$O$_{10}$: a four-layer stack of infinite-layer nickelates**|Yang Shen et.al.|[2612.25984v1](http://arxiv.org/abs/2612.25984v1)|null|
 |**2026-12-15 11:04:01**|**Qubit Spin Chains with Synaptic Depression: Dynamical Control of State Transfer**|Xavier Laurent et.al.|[2612.24233v1](http://arxiv.org/abs/2612.24233v1)|null|

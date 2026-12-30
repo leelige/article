@@ -1,5 +1,5 @@
 # arxiv-daily
- 自动更新 @ 2026-12-30 00:02:24 Asia/Shanghai
+ 自动更新 @ 2026-12-30 23:37:48 Asia/Shanghai
 
 ## Cost Model
 
@@ -44,7 +44,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 |**2026-12-27 10:09:21**|**FloodGate: Request Reordering and Throttled Admission for Offline LLM Batch Inference**|Huibing Dong et.al.|[2612.43420v1](http://arxiv.org/abs/2612.43420v1)|null|
 |**2026-12-24 03:27:42**|**Laser Spot Geometry Engineering for In-Situ Stoichiometry Tuning in Pulsed Laser Deposition**|Jaewoo Lee et.al.|[2612.40238v1](http://arxiv.org/abs/2612.40238v1)|null|
-|**2026-12-23 20:26:12**|**Strain-tuned topological phase transitions in a magnetic Kane-Mele-Haldane ferromagnet: from quantum spin Hall to a higher-Chern quantum anomalous Hall phase**|Masoud Javan et.al.|[2612.39930v1](http://arxiv.org/abs/2612.39930v1)|null|
+|**2026-12-23 20:26:12**|**Strain-tuned topological phase transitions in a magnetic Kane-Mele-Haldane ferromagnet: from quantum spin Hall to a higher-Chern quantum anomalous Hall phase**|Masoud Javan et.al.|[2612.39930v2](http://arxiv.org/abs/2612.39930v2)|null|
 |**2026-12-21 19:00:01**|**Few-photon scattering with time-modulated emitters in structured waveguides**|Joan Agustí et.al.|[2612.35606v1](http://arxiv.org/abs/2612.35606v1)|null|
 |**2026-12-16 06:26:13**|**La$_{5}$Ni$_{4}$O$_{10}$: a four-layer stack of infinite-layer nickelates**|Yang Shen et.al.|[2612.25984v1](http://arxiv.org/abs/2612.25984v1)|null|
 |**2026-12-15 11:04:01**|**Qubit Spin Chains with Synaptic Depression: Dynamical Control of State Transfer**|Xavier Laurent et.al.|[2612.24233v1](http://arxiv.org/abs/2612.24233v1)|null|
@@ -78,13 +78,13 @@
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-29 08:59:42**|**Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential**|Jing Wu et.al.|[2612.46237v1](http://arxiv.org/abs/2612.46237v1)|null|
 |**2026-12-28 06:57:23**|**Effects of Positional Descriptors on Data-Driven Time-Series Prediction of Strut Axial Force during Staged Excavation**|Jihoon Kim et.al.|[2612.44358v1](http://arxiv.org/abs/2612.44358v1)|null|
 |**2026-12-27 04:36:04**|**Crystal Topology as a Prior for Generative Materials Design**|Rundong Yao et.al.|[2612.43229v1](http://arxiv.org/abs/2612.43229v1)|null|
 |**2026-12-27 01:39:46**|**General-purpose tabular foundation models outperform domain specific-models for critical heat flux prediction across fluids and geometries**|Doyeong Lim et.al.|[2612.43112v1](http://arxiv.org/abs/2612.43112v1)|null|
 |**2026-12-26 19:15:36**|**Fusing DG-FEM Array Programs into Mega-kernels: An Automatic Code Generation Approach**|Kaushik Kulkarni et.al.|[2612.42996v1](http://arxiv.org/abs/2612.42996v1)|null|
 |**2026-12-24 18:42:00**|**Discriminative Flow Matching: A Teacher-Guided Feature Regularizer**|Om Govind Jha et.al.|[2612.41405v2](http://arxiv.org/abs/2612.41405v2)|null|
 |**2026-12-23 18:20:03**|**Twisted superlattices beyond homobilayers: Classification, energetic and geometric band flattening, and candidate materials**|Henrie L. Küppers et.al.|[2612.39666v1](http://arxiv.org/abs/2612.39666v1)|null|
-|**2026-12-23 09:01:19**|**ERP-JEPA: A Latent World Model for Planning in Enterprise Software**|Ayush Adarsh et.al.|[2612.38630v1](http://arxiv.org/abs/2612.38630v1)|null|
 |**2026-12-22 07:42:00**|**BridgeSQL: Bridging the Synthesis-Execution Gap in Text-to-SQL with Execution-Grounded Data Curation**|Yin Zhu et.al.|[2612.36467v1](http://arxiv.org/abs/2612.36467v1)|null|
 |**2026-12-22 03:43:50**|**FlowReasoning: Motion-to-Language Framework for Micro-Expression Recognition with LLMs**|Minghui Zhang et.al.|[2612.36221v1](http://arxiv.org/abs/2612.36221v1)|null|
 |**2026-12-21 09:10:49**|**REPLICA: Synthetic Spectra for Data-Efficient De Novo Peptide Sequencing**|Zhi Song et.al.|[2612.34350v1](http://arxiv.org/abs/2612.34350v1)|null|
