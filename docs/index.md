@@ -1,11 +1,12 @@
 # arxiv-daily
- 自动更新 @ 2026-12-30 23:37:48 Asia/Shanghai
+ 自动更新 @ 2026-12-31 23:50:51 Asia/Shanghai
 
 ## Cost Model
 
 ### Cost Model
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-30 05:02:53**|**SQLAct: SQL as the Action Space for Web Agents**|Renjie Liu et.al.|[2612.47759v1](http://arxiv.org/abs/2612.47759v1)|[link](https://github.com/Liu-rj/SQLAct)|
 |**2026-12-26 15:02:09**|**CrossRead: Verifying Both Sides of an Update in Private Set Intersection**|Zhiyi Li et.al.|[2612.42861v1](http://arxiv.org/abs/2612.42861v1)|null|
 |**2026-12-26 03:47:30**|**ScalePattern: Scalable Rule-Labeled Test Pattern Synthesis from Natural-Language Design Rules**|Zixiao Wang et.al.|[2612.42514v1](http://arxiv.org/abs/2612.42514v1)|null|
 |**2026-12-24 16:40:52**|**Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations**|Yomn Alkabakibi et.al.|[2612.41232v1](http://arxiv.org/abs/2612.41232v1)|null|
@@ -35,7 +36,6 @@
 |**2026-12-03 17:56:48**|**From Qubit Readout to DRBG Seed: A Per-Backend, Held-Out Entropy Account of a Cloud Quantum Randomness Service on Superconducting Hardware**|Hussain Billah et.al.|[2612.06168v1](http://arxiv.org/abs/2612.06168v1)|null|
 |**2026-12-03 08:46:19**|**SemMV: Materialized Views for Semantic Query Processing over Evolving Data**|Wanting Li et.al.|[2612.05260v1](http://arxiv.org/abs/2612.05260v1)|null|
 |**2026-12-02 21:33:20**|**Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization**|Sharath Chandra Kampili et.al.|[2612.04651v1](http://arxiv.org/abs/2612.04651v1)|null|
-|**2026-12-02 19:18:20**|**ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models**|Hassan Kandil et.al.|[2612.04539v1](http://arxiv.org/abs/2612.04539v1)|null|
 
 ## Knob Tuning
 
