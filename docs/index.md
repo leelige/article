@@ -1,5 +1,5 @@
 # arxiv-daily
- 自动更新 @ 2026-12-31 23:50:51 Asia/Shanghai
+ 自动更新 @ 2027-01-02 00:10:52 Asia/Shanghai
 
 ## Cost Model
 
@@ -78,6 +78,7 @@
 ### Database Tuning
 |Publish Date|Title|Author|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-31 01:25:04**|**GeneScholar: an LLM-driven gene summarization tool for biomedical research**|Wuchao Liu et.al.|[2612.49539v1](http://arxiv.org/abs/2612.49539v1)|null|
 |**2026-12-29 08:59:42**|**Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential**|Jing Wu et.al.|[2612.46237v1](http://arxiv.org/abs/2612.46237v1)|null|
 |**2026-12-28 06:57:23**|**Effects of Positional Descriptors on Data-Driven Time-Series Prediction of Strut Axial Force during Staged Excavation**|Jihoon Kim et.al.|[2612.44358v1](http://arxiv.org/abs/2612.44358v1)|null|
 |**2026-12-27 04:36:04**|**Crystal Topology as a Prior for Generative Materials Design**|Rundong Yao et.al.|[2612.43229v1](http://arxiv.org/abs/2612.43229v1)|null|
@@ -107,4 +108,3 @@
 |**2026-12-01 09:02:38**|**Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning**|Xinyue Yang et.al.|[2612.01313v2](http://arxiv.org/abs/2612.01313v2)|null|
 |**2026-11-30 19:27:49**|**Beyond Standalone Indexes: A Pairing Paradigm for Approximate Nearest Neighbor Search**|Ahmed Samin Yeaser Kabir et.al.|[2612.00247v1](http://arxiv.org/abs/2612.00247v1)|null|
 |**2026-11-30 14:39:18**|**Universal Interatomic Potentials Already Know Electron Density**|Xin Chen et.al.|[2611.41300v3](http://arxiv.org/abs/2611.41300v3)|null|
-|**2026-11-30 06:46:25**|**Accelerated Discovery of Semiconductors with Ultralow Lattice Thermal Conductivity Using Domain Knowledge and uMLP**|Yateng Wang et.al.|[2611.40564v1](http://arxiv.org/abs/2611.40564v1)|null|
